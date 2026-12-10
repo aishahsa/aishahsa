@@ -1,0 +1,14 @@
+---
+layout: layouts/case.njk
+pagination:
+  data: pages.casePages
+  size: 1
+  alias: item
+permalink: "/work/{{ item.meta.slug }}/index.html"
+eleventyComputed:
+  title: "{{ item.meta.sector }} — Client Work — Aishah"
+  navKey: work
+  noindex: true
+  bodyClass: "is-color is-case"
+  bodyStyle: "--bg:{{ item.meta.bg }};--accent:{{ item.meta.accent }};--fg:{{ item.meta.text | ink }};--fg-rgb:{{ item.meta.text | ink | rgb }}"
+---

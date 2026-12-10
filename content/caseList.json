@@ -1,0 +1,8 @@
+{
+  "cases": [
+    { "slug": "platform-roadmap", "sector": "Financial services", "client": "Large U.S. bank, business banking platform", "bg": "#1F3FD6", "accent": "#FF9900", "text": "light", "marker": "#1F3FD6", "problem": "How do you modernize a banking platform when a cutoff date sets half the roadmap?" },
+    { "slug": "share-growth", "sector": "Healthcare", "client": "Multinational healthcare manufacturer", "bg": "#C8E83A", "accent": "#D7141E", "text": "dark", "marker": "#A9C93A", "problem": "How do you win share in a crowded category without spending more on marketing?" },
+    { "slug": "product-validation", "sector": "Early-stage technology", "client": "Early-stage B2B technology startup", "bg": "#0E6F6A", "accent": "#FFA27A", "text": "light", "marker": "#0E6F6A", "problem": "How do you know you're building the right product before it exists?" },
+    { "slug": "service-launch", "sector": "Consumer durables", "client": "International durable goods manufacturer", "bg": "#5BB8F0", "accent": "#9C112D", "text": "dark", "marker": "#5BB8F0", "problem": "Is there a real market for a new home improvement service, and what should it offer first?" }
+  ]
+}

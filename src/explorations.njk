@@ -1,0 +1,40 @@
+---
+layout: layouts/index.njk
+title: "Explorations — Aishah"
+description: "{{ explorations.metaDescription }}"
+navKey: explorations
+permalink: /explorations/index.html
+noFooter: true
+---
+<section class="hero hero--expl g">
+  <div class="hero-col hero-col--expl">
+    <span class="m ink">{{ explorations.label }}</span>
+    <h1 class="h1-expl">{{ explorations.headline }}</h1>
+  </div>
+</section>
+
+<div class="masonry" id="gallery">
+  {% for it in explorations.items %}
+  <figure class="t">
+    <button type="button" class="img" data-i="{{ loop.index0 }}" aria-label="{{ explorations.labels.view }}: {{ it.title }}"
+      data-title="{{ it.title }}" data-year="{{ it.year or '' }}" data-url="{{ it.url or '' }}">
+      {% if it.kind == "video" %}<video src="{{ it.src }}" aria-label="{{ it.alt }}" autoplay muted loop playsinline preload="metadata"></video>
+      {% else %}<img src="{{ it.src }}" alt="{{ it.alt }}" loading="lazy">{% endif %}
+    </button>
+    <figcaption class="xcap">
+      {% if it.url %}<a class="ct" href="{{ it.url }}">{{ it.title }} ↗</a>{% else %}<span class="ct">{{ it.title }}</span>{% endif %}
+      <span class="m">{{ it.year or explorations.labels.yearNeeded }}</span>
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Exploration viewer">
+  <button type="button" class="lb-close" aria-label="Close">{{ explorations.labels.close }}</button>
+  <button type="button" class="lb-arrow lb-prev" aria-label="{{ explorations.labels.prev }}">←</button>
+  <button type="button" class="lb-arrow lb-next" aria-label="{{ explorations.labels.next }}">→</button>
+  <figure class="lb-fig">
+    <div class="lb-media"></div>
+    <figcaption class="lb-cap"><span class="lb-title"></span><span class="m lb-count"></span></figcaption>
+  </figure>
+</dialog>

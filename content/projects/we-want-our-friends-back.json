@@ -1,0 +1,67 @@
+{
+  "metaDescription": "Animated graphics about friendship after lockdown.",
+  "title": "We Want Our Friends Back",
+  "clock": "2021-04/1mo",
+  "tagline": "Animated graphics about friendship after lockdown.",
+  "body": "I picked Alex Williams's New York Times piece because it asked a question many of us had coming out of COVID: who are my people now? I drew friend circles like atoms, with circles, lines and bonds that tighten and loosen as the pandemic changes them. This is where the site's fine-line circles started.",
+  "buttons": [],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2021"
+    },
+    {
+      "label": "Type",
+      "value": "Animated infographics"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/we-want-our-friends-back/01.mp4",
+      "span": 12,
+      "height": 560,
+      "alt": "",
+      "caption": "01 — Hero — We Want Our Friends Back!",
+      "kind": "video"
+    },
+    {
+      "src": "/assets/images/we-want-our-friends-back/02.gif",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "02 — Spot 1 — The great social winnowing"
+    },
+    {
+      "src": "/assets/images/we-want-our-friends-back/03.mp4",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "03 — Spot 2 — The friendship pyramid",
+      "kind": "video"
+    },
+    {
+      "src": "/assets/images/we-want-our-friends-back/04.mp4",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "04 — Spot 3 — Weak ties",
+      "kind": "video"
+    },
+    {
+      "src": "/assets/images/we-want-our-friends-back/05.mp4",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "05 — Spot 4 — 80% fewer gatherings",
+      "kind": "video"
+    },
+    {
+      "src": "/assets/images/we-want-our-friends-back/06.mp4",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "06 — Light blue to black tracks the stages of the pandemic. Orange marks the strongest bond on each frame.",
+      "kind": "video"
+    }
+  ]
+}

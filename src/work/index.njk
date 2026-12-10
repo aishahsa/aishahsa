@@ -1,0 +1,25 @@
+---
+layout: layouts/index.njk
+title: "Client Work — Aishah"
+navKey: work
+noindex: true
+noFooter: true
+permalink: /work/index.html
+---
+<section class="hero hero--work g">
+  <div class="hero-col">
+    <span class="m ink">{{ workIndex.label }}</span>
+    <h1>{{ workIndex.headline }}</h1>
+    <p class="lede lede--muted">{{ workIndex.note }}</p>
+  </div>
+  <div class="clist">
+    <span class="m ink clist-label">{{ workIndex.listLabel }}</span>
+    {% for c in pages.cases %}
+    <a class="crow" href="/work/{{ c.slug }}/" style="--marker:{{ c.marker }}">
+      <span class="cmark" aria-hidden="true"><span class="cring"></span><span class="cdot"></span></span>
+      <span class="ctext"><span class="m">{{ c.sector }}</span><span class="cprob">{{ c.problem }}</span></span>
+      <span class="aarrow" aria-hidden="true">→</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>

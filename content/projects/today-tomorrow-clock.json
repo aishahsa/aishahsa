@@ -1,0 +1,22 @@
+{
+  "metaDescription": "Telling time when time stopped meaning much.",
+  "title": "Today, Tomorrow Clock",
+  "clock": "2020-09/4mo",
+  "tagline": "Telling time when time stopped meaning much.",
+  "body": "Two years into college, I realized I still had halfway to go. I wanted to capture how that felt: the routine, the repetition, an endless loop with no clear sense of where you are in time. So I built a clock that shows it. Each day of the week has its own colour. Solid text marks the current minute. The words name what I'm usually doing at that hour, so the clock reads as a schedule as much as a time.",
+  "buttons": [
+    { "label": "Open the clock ↗", "url": "https://aishahsa.github.io/Today-tomorrow-clock/", "style": "ink" }
+  ],
+  "meta": [
+    { "label": "Year", "value": "2020" },
+    { "label": "Type", "value": "Interactive clock" }
+  ],
+  "gallery": [
+    { "src": "/assets/images/today-tomorrow-clock/01.png", "span": 12, "height": 560, "alt": "The clock live in a browser", "caption": "01 — Live. Come back tomorrow and the colour changes. Speed mode: for when you're running out of time." },
+    { "src": "/assets/images/today-tomorrow-clock/02.jpg", "span": 6, "height": 340, "alt": "The clock in seven colours, one per day", "caption": "02 — Seven colours, one per day." },
+    { "src": "/assets/images/today-tomorrow-clock/03.png", "span": 6, "height": 340, "alt": "The words on the clock, taken from a weekly routine", "caption": "03 — The words come from my weekly routine." },
+    { "src": null, "span": 4, "height": 260, "alt": "", "caption": "04 — [Detail]" },
+    { "src": null, "span": 4, "height": 260, "alt": "", "caption": "05 — [Detail]" },
+    { "src": "/assets/images/today-tomorrow-clock/06.jpg", "span": 4, "height": 260, "alt": "A watch that has stopped telling the time", "caption": "06 — What if your watch stopped telling you the time?" }
+  ]
+}

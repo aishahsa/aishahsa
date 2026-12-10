@@ -1,0 +1,294 @@
+{
+  "label": "Explorations",
+  "metaDescription": "Sketches, motion tests and small coded experiments.",
+  "headline": "Sketches, motion tests and small coded experiments.",
+  "labels": {
+    "close": "Close ✕",
+    "prev": "Previous piece",
+    "next": "Next piece",
+    "view": "View larger",
+    "yearNeeded": "[year]"
+  },
+  "items": [
+    {
+      "src": "/assets/images/explorations/01.mp4",
+      "kind": "video",
+      "alt": "Exploration 1 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/02.mp4",
+      "kind": "video",
+      "alt": "Exploration 2 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/03.gif",
+      "kind": "image",
+      "alt": "Exploration 3 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/04.jpg",
+      "kind": "image",
+      "alt": "Exploration 4 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/05.jpg",
+      "kind": "image",
+      "alt": "Exploration 5 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/06.jpg",
+      "kind": "image",
+      "alt": "Exploration 6 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/07.jpg",
+      "kind": "image",
+      "alt": "Exploration 7 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/08.jpg",
+      "kind": "image",
+      "alt": "Exploration 8 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/09.jpg",
+      "kind": "image",
+      "alt": "Exploration 9 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/10.jpg",
+      "kind": "image",
+      "alt": "Exploration 10 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/11.jpg",
+      "kind": "image",
+      "alt": "Exploration 11 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/12.jpg",
+      "kind": "image",
+      "alt": "Exploration 12 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/13.gif",
+      "kind": "image",
+      "alt": "Exploration 13 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/14.jpg",
+      "kind": "image",
+      "alt": "Exploration 14 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/15.jpg",
+      "kind": "image",
+      "alt": "Exploration 15 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/16.jpg",
+      "kind": "image",
+      "alt": "Exploration 16 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/17.jpg",
+      "kind": "image",
+      "alt": "Exploration 17 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/18.jpg",
+      "kind": "image",
+      "alt": "Exploration 18 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/19.jpg",
+      "kind": "image",
+      "alt": "Exploration 19 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/20.jpg",
+      "kind": "image",
+      "alt": "Exploration 20 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/21.jpg",
+      "kind": "image",
+      "alt": "Exploration 21 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/22.jpg",
+      "kind": "image",
+      "alt": "Exploration 22 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/23.gif",
+      "kind": "image",
+      "alt": "Exploration 23 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/24.jpg",
+      "kind": "image",
+      "alt": "Exploration 24 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/25.mp4",
+      "kind": "video",
+      "alt": "Exploration 25 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/26.jpg",
+      "kind": "image",
+      "alt": "Exploration 26 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/27.jpg",
+      "kind": "image",
+      "alt": "Exploration 27 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/28.jpg",
+      "kind": "image",
+      "alt": "Exploration 28 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/29.jpg",
+      "kind": "image",
+      "alt": "Exploration 29 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/30.jpg",
+      "kind": "image",
+      "alt": "Exploration 30 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/31.jpg",
+      "kind": "image",
+      "alt": "Exploration 31 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/32.jpg",
+      "kind": "image",
+      "alt": "Exploration 32 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/33.jpg",
+      "kind": "image",
+      "alt": "Exploration 33 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/34.jpg",
+      "kind": "image",
+      "alt": "Exploration 34 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    },
+    {
+      "src": "/assets/images/explorations/35.jpg",
+      "kind": "image",
+      "alt": "Exploration 35 of 35",
+      "title": "Piece title",
+      "year": null,
+      "url": null
+    }
+  ]
+}

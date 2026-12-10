@@ -1,0 +1,62 @@
+{
+  "label": "About",
+  "metaDescription": "Aishah is a product and experience strategist.",
+  "headline": "I'm Aishah, a product and experience strategist.",
+  "intro": "I obsess over the best opportunities to improve the interactions between people and the tools, platforms, products and services they use. I do this by running research, and translating insights into a clear path forward, and building the systems that keep product teams moving.",
+  "background": {
+    "label": "01 — Background",
+    "rows": [
+      {
+        "when": "Jan 2027 – Present",
+        "org": "Two Things",
+        "roles": [
+          "Senior Strategist"
+        ]
+      },
+      {
+        "when": "Sep 2022 – Dec 2026",
+        "org": "Prophet",
+        "roles": [
+          "Senior Associate, <i>Engagement&nbsp;Manager Program</i>",
+          "Senior Associate",
+          "Associate"
+        ]
+      },
+      {
+        "when": "Jun 2021 – Apr 2022",
+        "org": "Instrument",
+        "roles": [
+          "Junior Freelance Strategist",
+          "Emerging Futures Strategy Intern"
+        ]
+      },
+      {
+        "when": "Jun 2019 – May 2021",
+        "org": "Radical Path",
+        "roles": [
+          "Design and Strategy Intern"
+        ]
+      },
+      {
+        "when": "Education",
+        "org": "Parsons School of Design",
+        "roles": [
+          "BFA, Communication Design",
+          "Summa cum laude"
+        ]
+      }
+    ]
+  },
+  "outside": {
+    "label": "02 — Outside work",
+    "body": "Perusing bookshops in Brooklyn. Trying every mezcal Negroni on the East Coast. PR-ing on the squat rack. Beta-testing a health tech app. Baking blueberry muffins. Catching up with family on FaceTime."
+  },
+  "site": {
+    "label": "03 — This site",
+    "tag": "Case study",
+    "title": "How this site was built"
+  },
+  "contact": {
+    "label": "04 — Contact"
+  }
+}

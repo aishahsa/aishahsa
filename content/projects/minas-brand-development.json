@@ -1,0 +1,62 @@
+{
+  "metaDescription": "A hotel brand built to be recognized at a glance.",
+  "title": "Mina’s Brand Development",
+  "clock": "2021-09/3mo",
+  "tagline": "A hotel brand built to be recognized at a glance.",
+  "body": "Mina's is a fictional hotel I built from scratch: what it stands for, how it talks, and how it looks. A tight colour palette and a repeated layout structure carry the identity, so it doesn't lean on the logo.",
+  "buttons": [],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2021"
+    },
+    {
+      "label": "Type",
+      "value": "Brand identity"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/minas-brand-development/01.jpg",
+      "span": 12,
+      "height": 560,
+      "alt": "",
+      "caption": "01 — [Identity overview]"
+    },
+    {
+      "src": "/assets/images/minas-brand-development/02.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "02 — [Colour palette]"
+    },
+    {
+      "src": "/assets/images/minas-brand-development/03.png",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "03 — [Layout structure]"
+    },
+    {
+      "src": "/assets/images/minas-brand-development/04.png",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "04 — [Detail]"
+    },
+    {
+      "src": "/assets/images/minas-brand-development/05.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "05 — [Detail]"
+    },
+    {
+      "src": "/assets/images/minas-brand-development/06.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "06 — [Detail]"
+    }
+  ]
+}

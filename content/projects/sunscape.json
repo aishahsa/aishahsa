@@ -1,0 +1,79 @@
+{
+  "metaDescription": "See where the sun will hit a building, before you live there.",
+  "title": "Sunscape",
+  "lede": "See where the sun will hit a building, before you live there.",
+  "buttons": [
+    {
+      "label": "Open the tool ↗",
+      "url": "https://aishahsa.github.io/Sunlight/Sunlight_Building.html",
+      "style": "solid"
+    }
+  ],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2026"
+    },
+    {
+      "label": "Type",
+      "value": "Coded tool"
+    }
+  ],
+  "hero": {
+    "src": "/assets/images/sunscape/01.mp4",
+    "kind": "video",
+    "alt": "The sun moving around a fixed viewer over one day",
+    "caption": "Fig. 1 — The sun moving around a fixed viewer over one day"
+  },
+  "sections": [
+    {
+      "type": "text",
+      "label": "01 — Why I made it",
+      "body": "When I was apartment hunting, I wanted to know where the light would fall months from now. Once you move in, you can't change it. Sunscape is a proof of concept for that question, for apartment hunters, anyone who cares about their circadian rhythm, and everyone's inner plant."
+    },
+    {
+      "type": "steps",
+      "label": "02 — How it works",
+      "steps": [
+        {
+          "title": "Pick a building",
+          "body": "Choose one of the preset buildings."
+        },
+        {
+          "title": "Move the sun",
+          "body": "Travel through the day and the year and watch time pass as light."
+        },
+        {
+          "title": "Move the camera",
+          "body": "Look around the scene to see what gets lit, what gets blocked, and where the shadow falls."
+        }
+      ]
+    },
+    {
+      "type": "figures",
+      "label": "03 — Screens",
+      "figures": [
+        {
+          "src": "/assets/images/sunscape/02.mp4",
+          "kind": "video",
+          "span": 7,
+          "alt": "Screen recording: the sun moving through a day",
+          "caption": "[Screen recording: the sun moving through a day]"
+        },
+        {
+          "src": "/assets/images/sunscape/03.png",
+          "kind": "image",
+          "span": 5,
+          "alt": "Screenshot of the original layout",
+          "caption": "[Screenshot: the original layout]"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "04 — What I learned",
+      "last": true,
+      "body": "I tested a version with no buildings, just a point on a map. In New York that didn't hold up: what matters is height, what's blocking you and what you see. The hardest part was describing organic, spatial movement precisely enough to become code. The camera is the current rework: it now stays with you while the sun moves around. Next, I want real addresses rendered in 3D from map data, and a mobile version that reads your location."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Order here = Projects page order and the Next project chain. The last one links back to the first. text: light = white text, dark = near-black text.",
+  "projects": [
+    { "slug": "sunscape", "title": "Sunscape", "size": "feature", "current": true, "year": "2026", "type": "Coded tool", "bg": "#4A1E5C", "accent": "#F2889D", "text": "light", "oneLiner": "See where the sun will hit a building, before you live there." },
+    { "slug": "softsong", "title": "SoftSong", "size": "feature", "current": true, "year": "2025", "type": "Generative art tool", "bg": "#4B2BE0", "accent": "#FFD400", "text": "light", "oneLiner": "Turn any song into a moving field of colour." },
+    { "slug": "archive-of-happiness", "title": "The Archive of Happiness", "size": "feature", "year": "2022", "type": "BFA thesis", "bg": "#F7E07A", "accent": "#0B8F4A", "text": "dark", "arrow": "→" },
+    { "slug": "listening-room", "title": "The Listening Room", "size": "short", "year": "2022", "type": "App and space concept", "bg": "#C9B8F5", "accent": "#C20074", "text": "dark", "arrow": "→" },
+    { "slug": "today-tomorrow-clock", "title": "Today, Tomorrow Clock", "size": "short", "year": "2020", "type": "Live coded clock", "bg": "#F5B921", "accent": "#11729C", "text": "dark", "arrow": "+" },
+    { "slug": "we-want-our-friends-back", "title": "We Want Our Friends Back", "size": "short", "year": "2021", "type": "Animated infographics", "bg": "#F6C3D3", "accent": "#0066FF", "text": "dark", "arrow": "→" },
+    { "slug": "focus-time", "title": "Focus Time", "size": "short", "year": "2021", "type": "App concept", "bg": "#E8504A", "accent": "#B2FF00", "text": "dark", "arrow": "→" },
+    { "slug": "minas-brand-development", "title": "Mina’s Brand Development", "size": "short", "year": "2021", "type": "Brand identity", "bg": "#5C1424", "accent": "#C788F2", "text": "light", "arrow": "→" },
+    { "slug": "metropolitan-diary", "title": "The Metropolitan Diary", "size": "short", "year": "2021", "type": "Typographic storytelling", "bg": "#E6D3B3", "accent": "#AD33FF", "text": "dark", "arrow": "→" },
+    { "slug": "iib-times", "title": "The IIB Times", "size": "short", "year": "2021", "type": "Editorial remix", "bg": "#6B6A1E", "accent": "#3CF2F2", "text": "light", "arrow": "→" },
+    { "slug": "type-a-magazine", "title": "Type A Magazine", "size": "short", "year": "2019", "type": "Magazine system", "bg": "#F25FA8", "accent": "#1700EB", "text": "dark", "arrow": "→" },
+    { "slug": "analysis-and-emotion", "title": "Analysis & Emotion", "size": "short", "year": "2019", "type": "Data-viz study", "bg": "#A8441C", "accent": "#25F48C", "text": "light", "arrow": "→" },
+    { "slug": "going-going-gone", "title": "Going, Going, Gone", "size": "short", "year": "2019", "type": "Publication identity", "bg": "#F26B3A", "accent": "#0011AD", "text": "dark", "arrow": "→" },
+    { "slug": "photo-365", "title": "Photo 365", "size": "short", "year": "2018–2020", "yearShort": "2018–20", "type": "Daily photo practice", "bg": null, "accent": null, "text": "dark", "arrow": "→" }
+  ]
+}

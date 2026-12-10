@@ -1,0 +1,41 @@
+{
+  "metaDescription": "A brand for a place to listen to music together.",
+  "title": "The Listening Room",
+  "clock": "2022-03/3mo",
+  "tagline": "A brand for a place to listen to music together.",
+  "body": "I love music, and I wanted to try a brand campaign for a space. Listening to music is fun and beautiful, and it's better together. The Listening Room is a concept for a room and an app where people gather to hear music and the artists who make it. In the room, artists, writers and producers talk about how they make their music. In the app, you see each song's history, how it was made, and what to play next. The rhythm of sound became the shapes that run through the identity, on the walls and on the screen.",
+  "buttons": [],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2022"
+    },
+    {
+      "label": "Type",
+      "value": "App and space concept"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/listening-room/01.jpg",
+      "span": 12,
+      "height": 560,
+      "alt": "",
+      "caption": "01 — One visual language across space and screen."
+    },
+    {
+      "src": "/assets/images/listening-room/02.png",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "02 — Shapes drawn from how sound moves."
+    },
+    {
+      "src": "/assets/images/listening-room/03.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "03 — The app extends the room to everyday listening."
+    }
+  ]
+}

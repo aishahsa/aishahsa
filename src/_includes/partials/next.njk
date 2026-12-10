@@ -1,0 +1,6 @@
+{# Needs: nextHref, nextLabel, nextTitle, nextBg, nextInk, nextAccent #}
+<a class="next" href="{{ nextHref }}" style="--bg:{{ nextBg }};--fg:{{ nextInk }};--accent:{{ nextAccent }}">
+  <span class="next-ring" aria-hidden="true"></span>
+  <span class="next-text"><span class="m">{{ nextLabel }}</span><span class="next-title">{{ nextTitle }}</span></span>
+  <span class="next-arrow" aria-hidden="true">→</span>
+</a>

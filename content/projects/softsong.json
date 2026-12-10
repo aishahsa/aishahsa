@@ -1,0 +1,84 @@
+{
+  "metaDescription": "Turn any song into a moving field of colour. My way to pretend I have synesthesia.",
+  "title": "SoftSong",
+  "lede": "Turn any song into a moving field of colour. My way to pretend I have synesthesia.",
+  "buttons": [
+    {
+      "label": "Open the tool ↗",
+      "url": "https://aishahsa.github.io/softsong/index.html",
+      "style": "solid"
+    },
+    {
+      "label": "View the code ↗",
+      "url": null,
+      "style": "outline"
+    }
+  ],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2025"
+    },
+    {
+      "label": "Type",
+      "value": "Generative art tool"
+    }
+  ],
+  "hero": {
+    "src": "/assets/images/softsong/01.jpg",
+    "kind": "image",
+    "alt": "SoftSong turning a song's cover art into a field of colour",
+    "caption": "Fig. 1 — the blue got here before the song did."
+  },
+  "sections": [
+    {
+      "type": "text",
+      "label": "01 — Why I made it",
+      "body": "I've always envied people with synesthesia, who see colour when they hear music. SoftSong was my way to fake it, and a fun way to get up to speed on everything AI now lets me build."
+    },
+    {
+      "type": "steps",
+      "label": "02 — How it works",
+      "steps": [
+        {
+          "title": "Paste a Spotify link",
+          "body": "SoftSong fetches the track's title, artist and cover art."
+        },
+        {
+          "title": "Pull the palette",
+          "body": "It shrinks the cover art, groups near-identical colours, skips near-black and near-white, and keeps the five most distinct."
+        },
+        {
+          "title": "Shape the field",
+          "body": "The colours drift as one moving field. You tune composition, spread, density and noise, and the interface recolours itself to stay readable."
+        }
+      ]
+    },
+    {
+      "type": "figures",
+      "label": "03 — Screens",
+      "figures": [
+        {
+          "src": "/assets/images/softsong/02.jpg",
+          "kind": "image",
+          "span": 7,
+          "alt": "Screenshot of one song's colour field",
+          "caption": "[Screenshot: one song's colour field]"
+        },
+        {
+          "src": null,
+          "kind": "image",
+          "span": 5,
+          "alt": "",
+          "caption": "[Screenshot: three songs side by side]"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "04 — What I learned",
+      "last": true,
+      "body": "SoftSong was my first real build. I set up Claude Code, read and checked the code myself in VS Code, learned Git, and worked through Spotify's developer setup, mistakes included. The hard parts sit under a quiet output: connecting APIs, animating in HTML, which isn't built for it, and handling covers that are mostly black or white. Midway through, Spotify retired the tempo and energy data the motion was designed around. Motion is now generated per track: the same song always moves the same way, just not from the music. Next, I want motion driven by the song itself, from an outside audio source or tracks visitors upload."
+    }
+  ]
+}

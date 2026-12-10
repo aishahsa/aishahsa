@@ -1,0 +1,21 @@
+{
+  "name": "Aishah",
+  "nav": [
+    { "label": "Projects", "href": "/", "key": "projects" },
+    { "label": "Explorations", "href": "/explorations/", "key": "explorations" },
+    { "label": "Client Work", "href": "/work/", "key": "work" },
+    { "label": "About", "href": "/about/", "key": "about" },
+    { "label": "How this site was built", "href": "/this-site/", "key": "site" }
+  ],
+  "contact": {
+    "_comment": "email: put the address here (MANIFEST.md lists it as confirmed). null shows a visible placeholder. linkedin.url: still needed (OPEN-ITEMS.md).",
+    "email": "aishahsa@gmail.com",
+    "linkedin": { "label": "LinkedIn ↗", "url": "https://www.linkedin.com/in/aishahsa/" }
+  },
+  "labels": {
+    "menu": "Menu",
+    "linkNeeded": "link needed",
+    "nextProject": "Next project",
+    "nextCase": "Next case"
+  }
+}

@@ -1,0 +1,46 @@
+---
+layout: layouts/index.njk
+title: "About — Aishah"
+description: "{{ about.metaDescription }}"
+navKey: about
+permalink: /about/index.html
+noFooter: true
+---
+<section class="hero hero--about g">
+  <div class="hero-col hero-col--about">
+    <span class="m ink">{{ about.label }}</span>
+    <h1>{{ about.headline }}</h1>
+    <p class="lede lede--wide">{{ about.intro }}</p>
+  </div>
+</section>
+
+<section class="g sec sec--index">
+  <span class="m ink label">{{ about.background.label }}</span>
+  <div class="tls">
+    {% for r in about.background.rows %}
+    <div class="tl"><span class="m tl-when">{{ r.when }}</span><span class="tl-org">{{ r.org }}</span><span class="tl-roles">{% for x in r.roles %}{{ x | safe }}{% if not loop.last %}<br>{% endif %}{% endfor %}</span></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="g sec sec--index">
+  <span class="m ink label">{{ about.outside.label }}</span>
+  <p class="lede lede--body8">{{ about.outside.body }}</p>
+</section>
+
+<section class="g sec sec--index">
+  <span class="m ink label">{{ about.site.label }}</span>
+  <a class="sitecard" href="/this-site/">
+    <span class="next-ring sitecard-ring" aria-hidden="true"></span>
+    <span class="sitecard-text"><span class="m card-meta"><span class="dot"></span>{{ about.site.tag }}</span><span class="sitecard-title">{{ about.site.title }}</span></span>
+    <span class="sitecard-arrow" aria-hidden="true">→</span>
+  </a>
+</section>
+
+<section class="g sec sec--index sec--contact">
+  <span class="m ink label">{{ about.contact.label }}</span>
+  <div class="bigcontact">
+    <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+    {% set l = site.contact.linkedin.label %}{% set url = site.contact.linkedin.url %}{% set cls = "" %}{% include "partials/link.njk" %}
+  </div>
+</section>

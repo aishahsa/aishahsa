@@ -1,0 +1,2 @@
+{# A figure image or video at its natural size, or a visible placeholder box when there is no file yet. Needs: fig (src, kind, alt) #}
+{% if fig.src %}{% if fig.kind == "video" %}<video src="{{ fig.src }}" aria-label="{{ fig.alt }}" autoplay muted loop playsinline preload="metadata"></video>{% else %}<img src="{{ fig.src }}" alt="{{ fig.alt }}" loading="lazy">{% endif %}{% endif %}

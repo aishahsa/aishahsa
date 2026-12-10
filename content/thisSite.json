@@ -1,0 +1,144 @@
+{
+  "label": "How this site was built",
+  "metaDescription": "I rebuilt my portfolio so a new case takes one text file to publish.",
+  "bg": "#1D1A4F",
+  "accent": "#F26B3A",
+  "headline": "I rebuilt my portfolio so a new case takes one text file to publish.",
+  "intro": "My old site lived on Squarespace. Every update was manual, so it trailed my work by years and held none of my client work. I moved it to a static site I edit as text files, so that adding a new piece of work to the portfolio site is as easy as chatting with Claude and pulling content from Notion and my desktop.",
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2026"
+    },
+    {
+      "label": "Role",
+      "value": "Product owner, researcher, designer"
+    },
+    {
+      "label": "With",
+      "value": "Claude Design, Claude Code, Notion"
+    },
+    {
+      "label": "Methods",
+      "value": "Sitemap, wireframes, divergent directions, decision log"
+    }
+  ],
+  "stats": [
+    {
+      "value": "27",
+      "label": "Decisions logged"
+    },
+    {
+      "value": "4",
+      "label": "Client cases, encrypted"
+    },
+    {
+      "value": "7",
+      "label": "Design directions explored"
+    },
+    {
+      "value": "21",
+      "label": "Page color pairs"
+    }
+  ],
+  "problem": {
+    "label": "01 — The problem",
+    "body": "Updating Squarespace meant rebuilding layouts by hand, so new work stayed off the site. Four years of client work never made it on. A portfolio that trails your work undersells it, and most readers give it under a minute."
+  },
+  "options": {
+    "label": "02 — Options considered",
+    "items": [
+      {
+        "tag": "Dropped",
+        "title": "Squarespace, with Claude driving the browser",
+        "body": "Eased small edits. Layout changes stayed manual."
+      },
+      {
+        "tag": "Dropped",
+        "title": "Notion Sites",
+        "body": "Fastest to edit. Reads as a template to design reviewers."
+      },
+      {
+        "tag": "Dropped",
+        "title": "Webflow",
+        "body": "Full design control, but another paid tool between me and the files."
+      },
+      {
+        "tag": "Chosen",
+        "title": "Static site on GitHub Pages",
+        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. A new case is one text file. Gave up: client work shares one password, with no view tracking.",
+        "chosen": true
+      }
+    ]
+  },
+  "did": {
+    "label": "03 — What I did",
+    "items": [
+      {
+        "n": "03.1",
+        "title": "Set the structure before the look",
+        "body": "Sitemap and grey wireframes first, so every hierarchy call was argued before any colour showed up."
+      },
+      {
+        "n": "03.2",
+        "title": "Diverged on seven directions",
+        "body": "Each judged on what it tells a hiring manager in ten seconds, and what it risks."
+      },
+      {
+        "n": "03.3",
+        "title": "Directed the AI tools",
+        "body": "Claude Design drafted in a shared canvas. I edited copy on the canvas and left comments for everything else. Every rule went onto one Build notes board that Claude Code reads before it builds."
+      },
+      {
+        "n": "03.4",
+        "title": "Built one system for every page",
+        "body": "Fixed type and spacing, 21 colour pairs and one case template. The hero circles are a clock of when each project ran: I moved a lot growing up, so I notice how time works in relation to place."
+      }
+    ]
+  },
+  "directions": {
+    "label": "04 — Directions, including the dropped ones",
+    "items": [
+      {
+        "id": "ledger",
+        "name": "Ledger",
+        "note": "Dropped — [why]"
+      },
+      {
+        "id": "daylight",
+        "name": "Daylight",
+        "note": "Dropped — [why]"
+      },
+      {
+        "id": "journal",
+        "name": "Field Journal",
+        "note": "Dropped — [why]"
+      },
+      {
+        "id": "daylight-ledger",
+        "name": "Daylight Ledger",
+        "note": "Dropped — [why]"
+      },
+      {
+        "id": "luminous",
+        "name": "Luminous",
+        "note": "Dropped — [why]"
+      },
+      {
+        "id": "contrast",
+        "name": "High Contrast",
+        "note": "Folded into the next one"
+      },
+      {
+        "id": "expanded",
+        "name": "High Contrast, expanded",
+        "note": "Chosen",
+        "chosen": true
+      }
+    ]
+  },
+  "outcome": {
+    "label": "05 — Outcome",
+    "body": "The site launches December 10, 2026. Adding a project is now a text file and one publish step, and the client cases sit behind real encryption, images included. Next up: moving Photo 365 off Tumblr and onto the site."
+  }
+}

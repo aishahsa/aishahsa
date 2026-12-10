@@ -1,0 +1,2 @@
+{# Renders a link, or a visible placeholder when the URL isn't known yet. Needs: l (label), url, cls #}
+{% if url %}<a class="{{ cls }}" href="{{ url }}">{{ l }}</a>{% else %}<span class="{{ cls }} is-todo" aria-disabled="true">{{ l }} <span class="todo">[{{ site.labels.linkNeeded }}]</span></span>{% endif %}

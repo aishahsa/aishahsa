@@ -1,0 +1,14 @@
+---
+layout: layouts/project-feature.njk
+pagination:
+  data: pages.featurePages
+  size: 1
+  alias: item
+permalink: "/projects/{{ item.meta.slug }}/index.html"
+eleventyComputed:
+  title: "{{ item.page.title }} — Aishah"
+  description: "{{ item.page.metaDescription }}"
+  navKey: projects
+  bodyClass: "is-color"
+  bodyStyle: "--bg:{{ item.meta.bg }};--accent:{{ item.meta.accent }};--fg:{{ item.meta.text | ink }};--fg-rgb:{{ item.meta.text | ink | rgb }};--panel:rgba(255,255,255,.1)"
+---

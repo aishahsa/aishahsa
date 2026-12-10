@@ -1,0 +1,62 @@
+{
+  "metaDescription": "Where my visual language started.",
+  "title": "Going, Going, Gone",
+  "clock": "2019-10/3mo",
+  "tagline": "Where my visual language started.",
+  "body": "The brief was to hold type and hierarchy together across 40 pages, not five or ten. I chose travel, something I do a lot, and filled the book with small pieces about being out in the world. The dark blue ground with bright colour felt like stars, like moving through the dark in a plane: one second you're there, the next you're gone. High contrast, bold colour and circles came out of this project, and they still shape my work, including this site.",
+  "buttons": [],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2019"
+    },
+    {
+      "label": "Type",
+      "value": "Publication identity"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/going-going-gone/01.jpg",
+      "span": 12,
+      "height": 560,
+      "alt": "",
+      "caption": "01 — [Cover]"
+    },
+    {
+      "src": "/assets/images/going-going-gone/02.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "02 — [Spread]"
+    },
+    {
+      "src": "/assets/images/going-going-gone/03.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "03 — [Spread]"
+    },
+    {
+      "src": "/assets/images/going-going-gone/04.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "04 — [Detail]"
+    },
+    {
+      "src": "/assets/images/going-going-gone/05.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "05 — [Detail]"
+    },
+    {
+      "src": "/assets/images/going-going-gone/06.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "06 — [Detail]"
+    }
+  ]
+}

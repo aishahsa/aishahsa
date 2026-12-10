@@ -1,0 +1,62 @@
+{
+  "metaDescription": "Good news, set as a newspaper.",
+  "title": "The IIB Times",
+  "clock": "2021-02/3mo",
+  "tagline": "Good news, set as a newspaper.",
+  "body": "Information is Beautiful collects good news the world tends to overlook. I set their data in the form we trust for stories, a newspaper, then flipped its purpose: there's very little to read. The paper is there to slow you down and appreciate how beautifully the stories are told.",
+  "buttons": [],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2021"
+    },
+    {
+      "label": "Type",
+      "value": "Editorial remix"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/iib-times/01.jpg",
+      "span": 12,
+      "height": 560,
+      "alt": "",
+      "caption": "01 — [Front page]"
+    },
+    {
+      "src": "/assets/images/iib-times/02.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "02 — [Spread]"
+    },
+    {
+      "src": "/assets/images/iib-times/03.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "03 — [Spread]"
+    },
+    {
+      "src": "/assets/images/iib-times/04.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "04 — [Detail]"
+    },
+    {
+      "src": "/assets/images/iib-times/05.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "05 — [Detail]"
+    },
+    {
+      "src": "/assets/images/iib-times/06.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "06 — [Detail]"
+    }
+  ]
+}

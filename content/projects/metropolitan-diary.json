@@ -1,0 +1,62 @@
+{
+  "metaDescription": "Small New York moments, kept.",
+  "title": "The Metropolitan Diary",
+  "clock": "2021-09/3mo",
+  "tagline": "Small New York moments, kept.",
+  "body": "The New York Times' Metropolitan Diary collects brief scenes from strangers' lives. Each is deeply personal, yet step back and they start to feel universal. I built it as a book of accumulation, a collection of moments that would otherwise disappear. Two weights of one typeface keep the focus on how each spread is arranged.",
+  "buttons": [],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2021"
+    },
+    {
+      "label": "Type",
+      "value": "Typographic storytelling"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/assets/images/metropolitan-diary/01.jpg",
+      "span": 12,
+      "height": 560,
+      "alt": "",
+      "caption": "01 — [Cover]"
+    },
+    {
+      "src": "/assets/images/metropolitan-diary/02.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "02 — [Spread]"
+    },
+    {
+      "src": "/assets/images/metropolitan-diary/03.jpg",
+      "span": 6,
+      "height": 340,
+      "alt": "",
+      "caption": "03 — [Spread]"
+    },
+    {
+      "src": "/assets/images/metropolitan-diary/04.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "04 — [Detail]"
+    },
+    {
+      "src": "/assets/images/metropolitan-diary/05.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "05 — [Detail]"
+    },
+    {
+      "src": "/assets/images/metropolitan-diary/06.jpg",
+      "span": 4,
+      "height": 260,
+      "alt": "",
+      "caption": "06 — [Detail]"
+    }
+  ]
+}
