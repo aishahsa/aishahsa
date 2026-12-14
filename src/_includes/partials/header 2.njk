@@ -1,0 +1,9 @@
+<header class="hdr-wrap">
+  <div class="hdr g">
+    <a class="logo" href="/">{{ site.name }}</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav">{{ site.labels.menu }}</button>
+    <nav id="primary-nav" class="nav" aria-label="Primary">
+      {% for item in site.nav %}<a href="{{ item.href }}"{% if item.key == navKey %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>

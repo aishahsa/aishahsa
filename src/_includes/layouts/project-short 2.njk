@@ -1,0 +1,37 @@
+---
+layout: layouts/base.njk
+---
+{% set m = item.meta %}{% set pg = item.page %}
+<div class="colorpage">
+{% clock pg.clock, "half" %}
+<main class="page">
+  <section class="phero g">
+    <div class="phero-col phero-col--short">
+      <a href="/" class="m mk back"><i><b></b></i>Projects</a>
+      <h1 class="h1-short">{{ pg.title }}</h1>
+      <p class="lede lede--tag">{{ pg.tagline }}</p>
+      <p class="p body-short">{{ pg.body }}</p>
+      {% for b in pg.buttons %}{% set l = b.label %}{% set url = b.url %}{% set cls = "btn btn--" + b.style %}{% include "partials/link.njk" %}{% endfor %}
+    </div>
+    <div class="note meta-note">
+      {% for x in pg.meta %}<span><span class="k">{{ x.label }}</span>{{ x.value }}</span>{% endfor %}
+    </div>
+  </section>
+
+  <div class="rule"></div>
+  <div class="gallery">
+    {% for row in pg.gallery | rows %}
+    <div class="frow">
+      {% for fig in row %}
+      <figure class="pfig" style="--ar:{{ fig.ar or 1.6 }}">
+        <div class="media{% if not fig.src %} ph{% endif %}">{% include "partials/media.njk" %}</div>
+        <figcaption class="m pcap">{{ fig.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</main>
+{% set nextHref = "/projects/" + item.next.slug + "/" %}{% set nextLabel = site.labels.nextProject %}{% set nextTitle = item.next.title %}{% set nextBg = item.next.bg or "#FFFFFF" %}{% set nextInk = item.next.text | ink %}{% set nextAccent = item.next.accent or "#0A0A0A" %}
+{% include "partials/next.njk" %}
+</div>

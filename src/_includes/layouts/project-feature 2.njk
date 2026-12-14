@@ -1,0 +1,54 @@
+---
+layout: layouts/base.njk
+---
+{% set m = item.meta %}{% set pg = item.page %}
+<div class="colorpage">
+<main class="page">
+  <section class="phero g">
+    <div class="phero-col">
+      <a href="/" class="m mk back"><i><b></b></i>Projects</a>
+      <h1 class="h1-feature">{{ pg.title }}</h1>
+      <p class="lede lede--feature">{{ pg.lede }}</p>
+      <div class="btns">
+        {% for b in pg.buttons %}{% set l = b.label %}{% set url = b.url %}{% set cls = "btn btn--" + b.style %}{% include "partials/link.njk" %}{% endfor %}
+      </div>
+    </div>
+    <div class="note meta-note">
+      {% for x in pg.meta %}<span><span class="k">{{ x.label }}</span>{{ x.value }}</span>{% endfor %}
+    </div>
+  </section>
+
+  <figure class="hero-fig">
+    <div class="media hero-media{% if not pg.hero.src %} ph{% endif %}" style="{% if pg.hero.src %}{% set r = pg.hero.src | ratio %}{% if r %}--ar:{{ r }}{% endif %}{% endif %}">{% set fig = pg.hero %}{% include "partials/media.njk" %}</div>
+    <figcaption class="m pcap">{{ pg.hero.caption }}</figcaption>
+  </figure>
+
+  {% for s in pg.sections %}
+  <section class="g sec{% if s.last %} sec--last{% endif %}">
+    <span class="m mk label"><i><b></b></i>{{ s.label }}</span>
+    {% if s.type == "text" %}
+      <p class="p body8">{{ s.body }}</p>
+    {% elif s.type == "steps" %}
+      <div class="steps">
+        {% for st in s.steps %}
+        <div class="step"><span class="stepnum"><span class="ring"></span>{{ loop.index }}</span><span class="steptitle">{{ st.title }}</span><span class="steptext">{{ st.body }}</span></div>
+        {% endfor %}
+      </div>
+    {% elif s.type == "figures" %}
+      {% for row in s.figures | rows %}
+      <div class="frow">
+        {% for fig in row %}
+        <figure class="pfig" style="--ar:{{ fig.ar or 1.6 }}">
+          <div class="media{% if not fig.src %} ph{% endif %}">{% include "partials/media.njk" %}</div>
+          <figcaption class="m pcap">{{ fig.caption }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    {% endif %}
+  </section>
+  {% endfor %}
+</main>
+{% set nextHref = "/projects/" + item.next.slug + "/" %}{% set nextLabel = site.labels.nextProject %}{% set nextTitle = item.next.title %}{% set nextBg = item.next.bg or "#FFFFFF" %}{% set nextInk = item.next.text | ink %}{% set nextAccent = item.next.accent or "#0A0A0A" %}
+{% include "partials/next.njk" %}
+</div>

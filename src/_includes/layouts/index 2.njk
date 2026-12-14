@@ -1,0 +1,8 @@
+---
+layout: layouts/base.njk
+bodyClass: "is-index"
+---
+<main class="page">
+{{ content | safe }}
+</main>
+{% if not noFooter %}{% include "partials/footer.njk" %}{% endif %}
