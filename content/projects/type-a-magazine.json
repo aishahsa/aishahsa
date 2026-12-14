@@ -4,7 +4,14 @@
   "clock": "2019-09/4mo",
   "tagline": "A magazine for type A designers, about type.",
   "body": "The brief was to build a magazine from a set of given content. The name came from the designers around me, many of them type A, and from typography itself. It was my first design system built end to end, and the looser, more playful precursor to Going, Going, Gone.",
-  "buttons": [],
+  "buttons": [
+    {
+      "label": "Flip through the book ↗",
+      "url": "/files/type-a-magazine.pdf",
+      "style": "ink",
+      "newTab": true
+    }
+  ],
   "meta": [
     {
       "label": "Year",
@@ -17,46 +24,40 @@
   ],
   "gallery": [
     {
-      "src": "/assets/images/type-a-magazine/01.jpg",
+      "src": "/assets/images/type-a-magazine/01",
       "span": 12,
       "height": 560,
-      "alt": "",
-      "caption": "01 — Cover and contents spread"
+      "alt": "Table of contents spread from Type A Magazine"
     },
     {
-      "src": "/assets/images/type-a-magazine/02.jpg",
+      "src": "/assets/images/type-a-magazine/02",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "02 — Spread"
+      "alt": "A magazine spread with large type and a letter from the editor"
     },
     {
-      "src": "/assets/images/type-a-magazine/03.jpg",
+      "src": "/assets/images/type-a-magazine/03",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "03 — Spread"
+      "alt": "An open magazine spread with a photograph and text"
     },
     {
-      "src": "/assets/images/type-a-magazine/04.jpg",
+      "src": "/assets/images/type-a-magazine/04",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "04 — Detail"
+      "alt": "A blue magazine spread"
     },
     {
-      "src": "/assets/images/type-a-magazine/05.jpg",
+      "src": "/assets/images/type-a-magazine/05",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "05 — Detail"
+      "alt": "A magazine spread with a sticker feature"
     },
     {
-      "src": "/assets/images/type-a-magazine/06.jpg",
+      "src": "/assets/images/type-a-magazine/06",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "06 — Type system"
+      "alt": "A grid of coloured type specimens"
     }
   ]
 }

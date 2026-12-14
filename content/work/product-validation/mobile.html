@@ -1,0 +1,74 @@
+<style>
+.case-product-validation .bm .b-m{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.02em;color:#FFFFFF}
+.case-product-validation .bm .b-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.case-product-validation .bm .b-note{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;line-height:1.6;color:#FFFFFF;border-left:1px solid #FFFFFF;padding-left:12px;display:flex;flex-direction:column;gap:4px}
+.case-product-validation .bm .b-sec{border-top:1px solid #FFFFFF;padding:16px 0 104px;align-items:start;row-gap:24px}
+.case-product-validation .bm .b-p{margin:0;font-size:18px;line-height:1.6}
+.case-product-validation .bm .b-ring{position:absolute;border-radius:50%;box-sizing:border-box;border:1.5px solid #FFFFFF}
+.case-product-validation .bm .b-ring2{position:absolute;border-radius:50%;box-sizing:border-box;border:2px solid #FFA27A}
+.case-product-validation .bm .b-dot{position:absolute;border-radius:50%;background:#FFA27A}
+.case-product-validation .bm .b-mk{display:inline-flex;align-items:center;gap:10px}
+.case-product-validation .bm .b-mk i{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid #FFA27A;box-sizing:border-box;position:relative}
+.case-product-validation .bm .b-mk i b{position:absolute;left:2.5px;top:2.5px;width:5px;height:5px;border-radius:50%;background:#FFA27A}
+.case-product-validation .bm .b-ph{border:1.5px dashed #FFFFFF;position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:20px;box-sizing:border-box}
+.case-product-validation .bm .b-cap{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;line-height:1.5;color:#FFFFFF}
+.case-product-validation .bm .b-cap{margin-top:24px}
+.case-product-validation .bm .b-ph .b-cap{margin-top:0}
+.case-product-validation .bm.b-mob [style*="grid-column"]:not(.b-figz):not(.b-figz *){grid-column:1 / -1 !important;grid-row:auto !important}
+.case-product-validation .bm.b-mob .b-g:not(.b-figz):not(.b-figz *){grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important}
+.case-product-validation .bm.b-mob [style*="grid-template-columns:repeat"]:not(.b-figz):not(.b-figz *){grid-template-columns:minmax(0,1fr) !important}
+.case-product-validation .bm.b-mob h1{font-size:38px !important;line-height:1.05 !important}
+.case-product-validation .bm.b-mob [style*="font-size:72px"]:not(.b-figz):not(.b-figz *),.case-product-validation .bm.b-mob [style*="font-size:64px"]:not(.b-figz):not(.b-figz *){font-size:44px !important}
+.case-product-validation .bm.b-mob [style*="font-size:32px"]:not(.b-figz):not(.b-figz *){font-size:24px !important}
+.case-product-validation .bm.b-mob [style*="font-size:28px"]:not(.b-figz):not(.b-figz *){font-size:21px !important}
+.case-product-validation .bm.b-mob [style*="font-size:24px"]:not(.b-figz):not(.b-figz *){font-size:20px !important}
+.case-product-validation .bm.b-mob [style*="font-size:22px"]:not(.b-figz):not(.b-figz *),.case-product-validation .bm.b-mob [style*="font-size:20px"]:not(.b-figz):not(.b-figz *){font-size:18px !important}
+.case-product-validation .bm.b-mob .b-p{font-size:17px !important}
+.case-product-validation .bm.b-mob .b-sec{padding:12px 0 64px !important}
+.case-product-validation .bm.b-mob [style*="padding:0 0 104px"]{padding-bottom:64px !important}
+.case-product-validation .bm.b-mob [style*="gap:104px"]:not(.b-figz):not(.b-figz *){gap:24px !important}
+.case-product-validation .bm.b-mob [style*="gap:80px"]:not(.b-figz):not(.b-figz *){gap:40px !important}
+.case-product-validation .bm.b-mob [style*="gap:48px 24px"]:not(.b-figz):not(.b-figz *){gap:32px !important}
+.case-product-validation .bm.b-mob [style*="max-width:960px"]{max-width:none !important}
+.case-product-validation .bm.b-mob [style*="min-height:2.4em"]{min-height:0 !important}
+.case-product-validation .bm.b-mob .b-stack-line{display:none !important}
+.case-product-validation .bm.b-mob .b-figz{width:1280px !important;max-width:none !important;transform-origin:0 0}
+.case-product-validation .bm.b-mob .b-g.b-stats.b-stats.b-stats{grid-template-columns:1fr 1fr !important;gap:14px 10px !important}
+.case-product-validation .bm.b-mob .b-g.b-stats.b-stats.b-stats > *{grid-column:auto !important;height:165px !important;gap:6px !important}
+.case-product-validation .bm.b-mob .b-stats .b-ring{width:165px !important;height:165px !important;margin-left:-82.5px !important}
+.case-product-validation .bm.b-mob .b-stats [style*="font-size:64px"]{font-size:34px !important}
+.case-product-validation .bm.b-mob .b-stats [style*="font-size:14px"]{font-size:12px !important;max-width:120px !important}
+.case-product-validation .bm.b-mob .b-fitall [style*="overflow"]{overflow:visible !important}
+.case-product-validation .bm.b-mob .b-figwrap{overflow-x:auto;overflow-y:hidden;position:relative;margin-right:-20px;padding-right:20px}
+.case-product-validation .bm.b-mob .b-g > *,.case-product-validation .bm.b-mob .b-sec > *,.case-product-validation .bm.b-mob .b-sec > * > *{min-width:0;max-width:100%}
+.case-product-validation .bm.b-mob .b-figsize{position:relative;overflow:hidden}
+.case-product-validation .bm.b-mob .b-vt{display:flex;flex-direction:column;gap:0;border-top:1px solid currentColor}
+.case-product-validation .bm.b-mob .b-vt-legend{display:flex !important;flex-wrap:wrap;gap:8px 14px;margin-bottom:16px;width:auto !important}
+.case-product-validation .bm.b-mob .b-vt-legend *{position:static !important}
+.case-product-validation .bm.b-mob .b-vt-row{display:flex;flex-direction:column;gap:10px;padding:14px 0;border-bottom:1px solid rgba(127,127,127,.5)}
+.case-product-validation .bm.b-mob .b-vt-when{font-size:12px;font-weight:500}
+.case-product-validation .bm.b-mob .b-vt-lane{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:start}
+.case-product-validation .bm.b-mob .b-vt-lab{font-size:13px;font-weight:500;line-height:1.3}
+.case-product-validation .bm.b-mob .b-vt-cell{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.case-product-validation .bm.b-mob .b-vt-cell > *{margin:0 !important;height:auto !important;min-height:0 !important;width:auto !important;max-width:100%}
+.case-product-validation .bm.b-mob .b-vt-cell [style*="position:absolute"]:not([style*="border-radius:50%"]){display:none}
+</style>
+<div class="bm b-mob" style="display:flex;flex-direction:column;gap:80px">
+<span class="b-m b-mk"><i><b></b></i>03 — The approach</span>
+<div style="display:flex;flex-direction:column;gap:16px">
+<span style="font-size:32px;font-weight:500;letter-spacing:-.02em">Testing a product that didn't exist yet</span>
+<div style="position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:12px">
+<span aria-hidden="true" class="b-stack-line" style="position:absolute;left:12%;right:12%;top:102px;height:1.5px;background:#FFFFFF"></span>
+<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><span style="position:relative;width:180px;height:180px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:500"><span class="b-ring" style="inset:0;background:#0E6F6A"></span><span style="position:relative">Hypothesis</span></span><span style="font-size:16px;line-height:1.45;max-width:220px">What the team believed users needed</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><span style="position:relative;width:180px;height:180px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:500"><span class="b-ring" style="inset:0;background:#0E6F6A"></span><span style="position:relative">AI concept</span></span><span style="font-size:16px;line-height:1.45;max-width:220px">4-slide loop showing features and value</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><span style="position:relative;width:180px;height:180px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:500"><span class="b-ring" style="inset:0;background:#0E6F6A"></span><span style="position:relative">Reaction</span></span><span style="font-size:16px;line-height:1.45;max-width:220px">What users wanted, ignored or doubted</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><span style="position:relative;width:180px;height:180px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:500"><span class="b-ring2" style="inset:0;background:#0E6F6A"></span><span style="position:relative">Decision</span></span><span style="font-size:16px;line-height:1.45;max-width:220px">Feature, partner and message calls</span></div>
+</div>
+<span class="b-cap" style="opacity:.85">Fig. 03a — Each question in the guide tested a hypothesis. Each concept slide gave users something real to react to.</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div style="border:1px solid #FFFFFF;padding:24px;display:flex;flex-direction:column;gap:8px"><span class="b-m" style="opacity:.8">For</span><span style="font-size:24px;font-weight:500">Product</span><span style="font-size:17px;line-height:1.5">Which features actually set it apart</span></div>
+<div style="border:1px solid #FFFFFF;padding:24px;display:flex;flex-direction:column;gap:8px"><span class="b-m" style="opacity:.8">For</span><span style="font-size:24px;font-weight:500">Business development</span><span style="font-size:17px;line-height:1.5">Which early adopters to pitch and partner with</span></div>
+<div style="border:1px solid #FFFFFF;padding:24px;display:flex;flex-direction:column;gap:8px"><span class="b-m" style="opacity:.8">For</span><span style="font-size:24px;font-weight:500">Marketing</span><span style="font-size:17px;line-height:1.5">How to position the product to them</span></div>
+</div>
+</div>

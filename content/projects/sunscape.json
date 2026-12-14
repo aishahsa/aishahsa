@@ -1,6 +1,7 @@
 {
   "metaDescription": "See where the sun will hit a building, before you live there.",
   "title": "Sunscape",
+  "clock": "2026-01/3mo",
   "lede": "See where the sun will hit a building, before you live there.",
   "buttons": [
     {
@@ -20,10 +21,9 @@
     }
   ],
   "hero": {
-    "src": "/assets/images/sunscape/01.mp4",
+    "src": "/assets/images/sunscape/01",
     "kind": "video",
-    "alt": "The sun moving around a fixed viewer over one day",
-    "caption": "Fig. 1 — The sun moving around a fixed viewer over one day"
+    "alt": "The sun moving around a fixed viewer over one day"
   },
   "sections": [
     {
@@ -54,18 +54,43 @@
       "label": "03 — Screens",
       "figures": [
         {
-          "src": "/assets/images/sunscape/02.mp4",
+          "src": "/assets/images/sunscape/02",
           "kind": "video",
           "span": 7,
-          "alt": "Screen recording: the sun moving through a day",
-          "caption": "[Screen recording: the sun moving through a day]"
+          "alt": "Screen recording: the sun moving through a day"
         },
         {
-          "src": "/assets/images/sunscape/03.png",
+          "src": "/assets/images/sunscape/03",
           "kind": "image",
           "span": 5,
-          "alt": "Screenshot of the original layout",
-          "caption": "[Screenshot: the original layout]"
+          "alt": "Screenshot of the original layout"
+        }
+      ],
+      "carousel": [
+        {
+          "src": "/assets/images/sunscape/04",
+          "kind": "image",
+          "alt": "Screenshot of Sunscape V1.0: dark layout with a translucent 3D building, sun readouts on the left and time and date sliders below"
+        },
+        {
+          "src": "/assets/images/sunscape/05",
+          "kind": "image",
+          "alt": "Screenshot of Sunscape V1.1: light layout with an orange-lit building on a grid"
+        },
+        {
+          "src": "/assets/images/sunscape/06",
+          "kind": "image",
+          "alt": "Screenshot of Sunscape V1.2A: address, time-of-day and date sliders across the top of a building lit in orange"
+        },
+        {
+          "src": "/assets/images/sunscape/07",
+          "kind": "image",
+          "alt": "Screenshot of Sunscape V1.2B: the same layout with the building's sunlit faces in red"
+        },
+        {
+          "src": "/assets/images/sunscape/08",
+          "kind": "image",
+          "alt": "Screenshot of Sunscape V1.3: sidebar with a two-ring time and date dial beside an orange-lit building"
         }
       ]
     },

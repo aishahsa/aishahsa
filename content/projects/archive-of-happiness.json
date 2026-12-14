@@ -1,0 +1,127 @@
+{
+  "metaDescription": "A 200-page book that captures happiness as images, sound, colour and shape.",
+  "title": "The Archive of Happiness",
+  "clock": "2022-01/5mo",
+  "lede": "A 200-page book that captures happiness as images, sound, colour and shape.",
+  "buttons": [
+    {
+      "label": "Flip through the book ↗",
+      "url": "/files/archive-of-happiness.pdf",
+      "style": "ink",
+      "newTab": true
+    }
+  ],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2022"
+    },
+    {
+      "label": "Type",
+      "value": "BFA thesis"
+    }
+  ],
+  "hero": {
+    "src": "/assets/images/archive-of-happiness/01",
+    "alt": "Three copies of The Archive of Happiness fanned in a stack on a dark grey surface",
+    "kind": "image"
+  },
+  "strip": [
+    {
+      "src": "/assets/images/archive-of-happiness/02",
+      "alt": "The book open to a story titled Transportation in Prague, its words filling the facing page"
+    },
+    {
+      "src": "/assets/images/archive-of-happiness/03",
+      "alt": "The book open to Experiment Two, beside a column of dots drawn from an audio recording"
+    },
+    {
+      "src": "/assets/images/archive-of-happiness/04",
+      "alt": "The book open to a spread of solid yellow"
+    },
+    {
+      "src": "/assets/images/archive-of-happiness/05",
+      "alt": "The book standing open, seen from the spine"
+    },
+    {
+      "src": "/assets/images/archive-of-happiness/06",
+      "alt": "The spines of three copies stacked"
+    }
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "label": "01 — Why I made it",
+      "body": "After nearly two years of pandemic life, all I wanted was to make work with other people and explore things that made me happy. I'd also been thinking about how a single experience changes depending on how it's framed. A story told today isn't the same story remembered a month later, or retold to someone new. That became the question: how do you capture something as ephemeral as happiness in a visual forms, and what happens to it as it moves from one form to the next?"
+    },
+    {
+      "type": "steps",
+      "label": "02 — One story, three forms",
+      "body": "I started with depth: four storytellers, each story followed through three states.",
+      "steps": [
+        {
+          "title": "The telling",
+          "body": "I asked four people one question: can you tell me a really funny story? Each telling became still portraits paired with their words."
+        },
+        {
+          "title": "The memory",
+          "body": "Then the story came back as memory, shown as deconstructed audio waveforms: the shape of a voice as it remembers."
+        },
+        {
+          "title": "The retelling",
+          "body": "The book is the retelling. Each story runs across several pages, followed by a short bridge on how the stories came to life."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "03 — Three questions, 27 people",
+      "body": "Then I went broad. I asked 27 people three questions. Some answered on the phone, some over text, some in person. Each question became its own section, built from their answers.",
+      "steps": [
+        {
+          "title": "What colour is happiness?",
+          "body": "In the book: pages 86 to 141."
+        },
+        {
+          "title": "How would you define happiness?",
+          "body": "In the book: pages 142 to 171."
+        },
+        {
+          "title": "What shape is happiness?",
+          "body": "In the book: page 172 onwards."
+        }
+      ],
+      "numbered": false
+    },
+    {
+      "type": "figures",
+      "label": "04 — Spreads",
+      "figures": [
+        {
+          "src": "/assets/images/archive-of-happiness/07",
+          "alt": "The contents spread of the book",
+          "span": 4,
+          "height": 420
+        },
+        {
+          "src": "/assets/images/archive-of-happiness/08",
+          "alt": "A book spread with two strips of black-and-white portraits",
+          "span": 4,
+          "height": 420
+        },
+        {
+          "src": "/assets/images/archive-of-happiness/09",
+          "alt": "A full spread of solid orange, labelled with its colour code",
+          "span": 4,
+          "height": 420
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "05 — What I learned",
+      "body": "This was one of the first times I started small to explore a space. The first four stories helped me understand what was out there before I scaled the idea and gathered input from a much wider group of people. They also showed me there was a there there: people wanted to talk about happiness, and it brought up the emotions I hoped it would.",
+      "last": true
+    }
+  ]
+}

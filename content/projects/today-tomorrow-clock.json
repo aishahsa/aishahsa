@@ -12,11 +12,10 @@
     { "label": "Type", "value": "Interactive clock" }
   ],
   "gallery": [
-    { "src": "/assets/images/today-tomorrow-clock/01.png", "span": 12, "height": 560, "alt": "The clock live in a browser", "caption": "01 — Live. Come back tomorrow and the colour changes. Speed mode: for when you're running out of time." },
-    { "src": "/assets/images/today-tomorrow-clock/02.jpg", "span": 6, "height": 340, "alt": "The clock in seven colours, one per day", "caption": "02 — Seven colours, one per day." },
-    { "src": "/assets/images/today-tomorrow-clock/03.png", "span": 6, "height": 340, "alt": "The words on the clock, taken from a weekly routine", "caption": "03 — The words come from my weekly routine." },
-    { "src": null, "span": 4, "height": 260, "alt": "", "caption": "04 — [Detail]" },
-    { "src": null, "span": 4, "height": 260, "alt": "", "caption": "05 — [Detail]" },
-    { "src": "/assets/images/today-tomorrow-clock/06.jpg", "span": 4, "height": 260, "alt": "A watch that has stopped telling the time", "caption": "06 — What if your watch stopped telling you the time?" }
+    { "src": "/assets/images/today-tomorrow-clock/01", "span": 12, "height": 560, "alt": "The clock live in a browser" },
+    { "src": "/assets/images/today-tomorrow-clock/02", "span": 6, "height": 340, "alt": "The clock in seven colours, one per day" },
+    { "src": "/assets/images/today-tomorrow-clock/03", "span": 6, "height": 340, "alt": "The words on the clock, taken from a weekly routine" },
+    { "src": "/assets/images/today-tomorrow-clock/04", "span": 6, "height": 340, "alt": "The clock reading sleep on a Tuesday, with a speed mode and slow mode switch" },
+    { "src": "/assets/images/today-tomorrow-clock/05", "span": 6, "height": 340, "alt": "A watch that has stopped telling the time" }
   ]
 }

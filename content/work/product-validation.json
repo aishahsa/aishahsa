@@ -1,0 +1,103 @@
+{
+  "title": "Helped a startup sign beta partners ahead of schedule by testing the product before it was built.",
+  "clock": "2023-04/2mo",
+  "intro": "An early-stage B2B technology company was building fast, but test partners sent mixed signals and the team couldn't agree on its value proposition. I designed and ran research with prospective users, using AI-generated concepts as stimuli, and turned what we heard into direction for product, business development and marketing. The company secured beta partners six months ahead of plan.",
+  "meta": [
+    {
+      "label": "Client",
+      "value": "Early-stage B2B technology startup"
+    },
+    {
+      "label": "Role",
+      "value": "Research lead"
+    },
+    {
+      "label": "Client teams",
+      "value": "Product, growth and marketing leads"
+    },
+    {
+      "label": "Methods",
+      "value": "In-depth interviews, concept testing, generative AI stimuli, synthesis"
+    }
+  ],
+  "stats": [
+    {
+      "value": "6 mo",
+      "label": "ahead of plan on beta partners"
+    },
+    {
+      "value": "0",
+      "label": "lines of code needed to test the idea"
+    },
+    {
+      "value": "4",
+      "label": "concept slides built with generative AI"
+    }
+  ],
+  "problem": {
+    "label": "01 — The problem",
+    "body": "The team were deep industry experts, but they were still removed from the people who would use the product. Test partners sent mixed signals, and inside the company there was no shared view of which features mattered or who to sell to first.",
+    "sourceLabel": "Source",
+    "source": "Client stakeholder interviews and test partner feedback"
+  },
+  "activities": {
+    "label": "02 — Key activities",
+    "items": [
+      {
+        "n": "02.1",
+        "title": "Reframed the question",
+        "body": "Designed a series of studies and conversations with prospective users to test which problems the product should solve, not only which features people liked."
+      },
+      {
+        "n": "02.2",
+        "title": "Wrote the guide with the client",
+        "body": "Co-wrote a 22-question discussion guide with client stakeholders, so every question tested a product hypothesis they cared about."
+      },
+      {
+        "n": "02.3",
+        "title": "Made the product testable before it existed",
+        "body": "Built a 4-slide concept loop with generative AI to show features and value propositions to users who couldn't try a working product yet."
+      },
+      {
+        "n": "02.4",
+        "title": "Turned reactions into decisions",
+        "body": "Led outreach to industry professionals, ran synthesis sessions and mapped feedback against each concept. Delivered prioritized insights with actions for product, business development and marketing."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Method — 02.4",
+        "value": "Recruiting and outreach to industry professionals"
+      },
+      {
+        "label": "Method — 02.3",
+        "value": "Generative AI prototyping"
+      }
+    ]
+  },
+  "work": {
+    "desktop": "content/work/product-validation/desktop.html",
+    "mobile": "content/work/product-validation/mobile.html"
+  },
+  "tradeoff": {
+    "label": "04 — The tradeoff",
+    "boxes": [
+      {
+        "tag": "Prioritized",
+        "title": "Concept stimuli over a working prototype",
+        "body": "Users could react to the idea months before a build existed, so the roadmap changed while it was still cheap to change.",
+        "strong": true
+      },
+      {
+        "tag": "Deprioritized",
+        "title": "Real usage data",
+        "body": "Reactions to a concept aren't behavior. We treated the findings as direction to confirm in beta, not as proof.",
+        "strong": false
+      }
+    ]
+  },
+  "outcome": {
+    "label": "05 — Outcome",
+    "body": "The company reprioritized its roadmap around what users valued and secured early beta partners six months ahead of schedule. Product, growth and marketing worked from one set of insights."
+  }
+}

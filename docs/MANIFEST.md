@@ -56,8 +56,7 @@ URL slugs are deliberately generic (rule 6.2). The C01–C04 codes are internal 
 |---|---|---|---|
 | Today, Tomorrow Clock | Open the clock ↗ | https://aishahsa.github.io/Today-tomorrow-clock/ | Confirmed |
 | SoftSong | Open the tool ↗ | https://aishahsa.github.io/softsong | Confirm with Aishah |
-| SoftSong | View the code ↗ | GitHub repo URL | Needed |
-| Sunscape | Open the tool ↗ / View the code ↗ | GitHub Pages URL and repo (repo is named "Sunscape") | Needed |
+| Sunscape | Open the tool ↗ | GitHub Pages URL | Needed |
 | The Archive of Happiness | Flip through the book ↗ | `/files/archive-of-happiness.pdf` (open in new tab) | PDF needed. Suggested label: "Read the book (PDF) ↗" |
 | Photo 365 | See the archive on Tumblr ↗ | Tumblr URL | Needed |
 | Every footer, About | LinkedIn | LinkedIn profile URL | Needed |

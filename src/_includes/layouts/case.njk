@@ -6,8 +6,7 @@ layout: layouts/base.njk
 {% clock pg.clock, "full" %}
 <main class="page">
   <section class="chero g">
-    <a href="/work/" class="back-link">Client Work</a>
-    <span class="m mk sector"><i><b></b></i>{{ m.sector }}</span>
+    <a href="/work/" class="m mk back sector"><i><b></b></i>Client Work</a>
     <h1 class="h1-case">{{ pg.title }}</h1>
     <p class="p intro">{{ pg.intro }}</p>
     <div class="note meta-row">
@@ -15,7 +14,7 @@ layout: layouts/base.njk
     </div>
   </section>
 
-  <div class="g stats">
+  <div class="g stats{% if pg.stats.length == 4 %} stats--4{% endif %}">
     {% for s in pg.stats %}<div class="stat"><span class="ring"></span><span class="statnum">{{ s.value }}</span><span class="statlabel">{{ s.label }}</span></div>{% endfor %}
   </div>
 
@@ -37,6 +36,12 @@ layout: layouts/base.njk
     </div>
   </section>
 
+  {% if pg.work.desktop %}
+  <section class="sec sec--board case-{{ m.slug }}">
+    {% rawfile pg.work.desktop %}
+    {% rawfile pg.work.mobile %}
+  </section>
+  {% else %}
   <section class="sec sec--work">
     <span class="m mk label"><i><b></b></i>{{ pg.work.label }}</span>
 
@@ -79,10 +84,11 @@ layout: layouts/base.njk
       </figure>
     </div>
   </section>
+  {% endif %}
 
   <section class="g sec">
     <span class="m mk label"><i><b></b></i>{{ pg.tradeoff.label }}</span>
-    <div class="chain-wrap">
+    {% if pg.tradeoff.chain %}<div class="chain-wrap">
       <span class="m dim">{{ pg.tradeoff.chainLabel }}</span>
       <div class="chain">
         <span class="chain-line" aria-hidden="true"></span>
@@ -90,7 +96,7 @@ layout: layouts/base.njk
         <div class="link{% if c.end %} link--end{% endif %}"><span class="link-dot"></span><span class="link-title">{{ c.title }}</span><span class="link-text">{{ c.body }}</span></div>
         {% endfor %}
       </div>
-    </div>
+    </div>{% endif %}
     <div class="boxes">
       {% for b in pg.tradeoff.boxes %}
       <div class="box{% if b.strong %} box--strong{% endif %}"><span class="m">{{ b.tag }}</span><span class="box-title">{{ b.title }}</span><span class="box-text">{{ b.body }}</span></div>

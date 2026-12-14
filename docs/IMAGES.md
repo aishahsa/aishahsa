@@ -1,9 +1,8 @@
 # Images
 
-Name each file `assets/images/<project>/<NN>.<ext>` (jpg, png, gif or mp4). NN follows the order the slots appear on the page, top to bottom. The same list is in `images.csv`.
+**The file name is the caption.** Name each file `assets/images/<project>/<NN> <Caption>.<ext>` (jpg, png, gif, webp, mp4 or webm). To change a caption, rename the file and keep the number: NN is how the page finds the image. A "/" typed in Finder shows as "/" on the page. Explorations titles work the same way. Client work figures are drawn in code and keep their own captions.
 
-Captions in [brackets] are placeholders: write the real caption once the image is chosen. Captions sit below the image.
-
+The captions listed below are the original plan; the file names are what the site shows.
 
 ## Sunscape (`sunscape/`)
 
@@ -113,12 +112,7 @@ Captions in [brackets] are placeholders: write the real caption once the image i
 
 ## Photo 365 (`photo-365/`)
 
-- `photo-365/01` · gallery · 01 — [Photo] *(placeholder)*
-- `photo-365/02` · gallery · 02 — [Photo] *(placeholder)*
-- `photo-365/03` · gallery · 03 — [Photo] *(placeholder)*
-- `photo-365/04` · gallery · 04 — [Photo] *(placeholder)*
-- `photo-365/05` · gallery · 05 — [Photo] *(placeholder)*
-- `photo-365/06` · gallery · 06 — [Photo] *(placeholder)*
+An interlocking grid of every numbered file in the folder, in number order; the layout follows each photo's shape. Name each one "NN Caption.jpg"; the caption doubles as the alt text. Add or renumber freely.
 
 ## Explorations (`explorations/`)
 

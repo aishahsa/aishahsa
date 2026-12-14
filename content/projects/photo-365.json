@@ -1,0 +1,26 @@
+{
+  "metaDescription": "A photo a day, so I'd never start from nothing.",
+  "title": "Photo 365",
+  "clock": "2018-01/24mo",
+  "tagline": "A photo a day, so I'd never start from nothing.",
+  "body": "You can't just sit down one day and decide to create. It's a practice: keep looking for what's interesting and beautiful, and give yourself a structure to catch it. Photo 365 was that structure. For about two years, I took one photo a day, building a library I still go back to when I need a starting point.",
+  "buttons": [
+    {
+      "label": "See the archive on Tumblr ↗",
+      "url": "https://aishahsa.tumblr.com/archive",
+      "style": "ink"
+    }
+  ],
+  "meta": [
+    {
+      "label": "Year",
+      "value": "2018–2020"
+    },
+    {
+      "label": "Type",
+      "value": "Daily photo practice"
+    }
+  ],
+  "gallery": [],
+  "grid": "/assets/images/photo-365"
+}

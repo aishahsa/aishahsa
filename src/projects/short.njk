@@ -10,5 +10,5 @@ eleventyComputed:
   description: "{{ item.page.metaDescription }}"
   navKey: projects
   bodyClass: "is-color"
-  bodyStyle: "--bg:{{ item.meta.bg }};--accent:{{ item.meta.accent }};--fg:{{ item.meta.text | ink }};--fg-rgb:{{ item.meta.text | ink | rgb }};--panel:rgba(255,255,255,.28)"
+  bodyStyle: "--bg:{{ item.meta.bg or '#FFFFFF' }};--accent:{{ item.meta.accent or '#0A0A0A' }};--fg:{{ item.meta.text | ink }};--fg-rgb:{{ item.meta.text | ink | rgb }};--panel:rgba(255,255,255,.28)"
 ---

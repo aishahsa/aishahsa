@@ -7,7 +7,7 @@ const f = (n) => +n.toFixed(2);
  * Clock hero from a data-clock tag: "YYYY-MM/Nmo".
  * Big ring = the year, ticks at 12/3/6/9, hand at the start month (January at 12).
  * Accent ring diameter = min(200, 40 + 10 × months). Thin centre rings = years since 2018 (2018 = year one).
- * Desktop values: cx 1150, cy 440, R 230. variant "half" = short project pages (scale .5, origin 1300,100).
+ * Desktop values: cx 1150, cy 440, R 230. variant "side" = project pages (ring only, sized in CSS, above Year / Type).
  */
 export function clock(tag, variant = "full") {
   const m = /^(\d{4})-(\d{2})\/(\d+)mo$/.exec(tag || "");
@@ -28,7 +28,9 @@ export function clock(tag, variant = "full") {
   s += `<circle class="ck-dot" cx="${cx}" cy="${cy}" r="6"/>`;
   s += `<circle class="ck-acc" cx="${f(tx)}" cy="${f(ty)}" r="${accentD / 2}"/>`;
   s += `<circle class="ck-accdot" cx="${f(tx)}" cy="${f(ty)}" r="9"/>`;
-  return `<div class="clock clock--${variant}" aria-hidden="true" data-clock="${esc(tag)}"><svg viewBox="0 0 1440 900" focusable="false">${s}</svg></div>`;
+  // How far the accent ring pokes above the big ring, as a share of its diameter (project pages shrink to fit it)
+  const over = Math.max(0, accentD / 2 - (ty - (cy - R))) / (2 * R);
+  return `<div class="clock clock--${variant}" aria-hidden="true" data-clock="${esc(tag)}"><svg viewBox="${variant === "side" ? `${cx - R} ${cy - R} ${2 * R} ${2 * R}` : "0 0 1440 900"}" focusable="false"${variant === "side" ? ` style="--over:${f(over)}"` : ""}>${s}</svg></div>`;
 }
 
 // ---------- 3-year roadmap (Fig. 03c) ----------

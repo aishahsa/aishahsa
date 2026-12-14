@@ -17,50 +17,44 @@
   ],
   "gallery": [
     {
-      "src": "/assets/images/we-want-our-friends-back/01.mp4",
+      "src": "/assets/images/we-want-our-friends-back/01",
       "span": 12,
       "height": 560,
-      "alt": "",
-      "caption": "01 — Hero — We Want Our Friends Back!",
+      "alt": "Overlapping circles and shapes above the words “but which ones?”",
       "kind": "video"
     },
     {
-      "src": "/assets/images/we-want-our-friends-back/02.gif",
+      "src": "/assets/images/we-want-our-friends-back/02",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "02 — Spot 1 — The great social winnowing"
+      "alt": "One orange circle linked to many white circles"
     },
     {
-      "src": "/assets/images/we-want-our-friends-back/03.mp4",
+      "src": "/assets/images/we-want-our-friends-back/03",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "03 — Spot 2 — The friendship pyramid",
+      "alt": "Circles of friends stacked in a pyramid of tiers",
       "kind": "video"
     },
     {
-      "src": "/assets/images/we-want-our-friends-back/04.mp4",
+      "src": "/assets/images/we-want-our-friends-back/04",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "04 — Spot 3 — Weak ties",
+      "alt": "White circles joined by thin, loose lines",
       "kind": "video"
     },
     {
-      "src": "/assets/images/we-want-our-friends-back/05.mp4",
+      "src": "/assets/images/we-want-our-friends-back/05",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "05 — Spot 4 — 80% fewer gatherings",
+      "alt": "Rows of outlined circles crossed by a band of orange ones",
       "kind": "video"
     },
     {
-      "src": "/assets/images/we-want-our-friends-back/06.mp4",
+      "src": "/assets/images/we-want-our-friends-back/06",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "06 — Light blue to black tracks the stages of the pandemic. Orange marks the strongest bond on each frame.",
+      "alt": "Four of the animation frames side by side",
       "kind": "video"
     }
   ]

@@ -1,0 +1,107 @@
+{
+  "title": "Sized an 11M-household market and helped a new business unit win $5M in first-round funding.",
+  "clock": "2023-09/6mo",
+  "intro": "Leadership at an international durable goods manufacturer saw promise in a new home improvement service but had no proof. I co-led the PMO, synthesized the customer research, supported the development of a 1,500-person survey, and turned the results into the executive business case. The new business unit secured $5M in first-round investment.",
+  "meta": [
+    {
+      "label": "Client",
+      "value": "International durable goods manufacturer"
+    },
+    {
+      "label": "Role",
+      "value": "PMO co-lead, research synthesis and survey design"
+    },
+    {
+      "label": "Client teams",
+      "value": "Insights and analytics team, VP stakeholders"
+    },
+    {
+      "label": "Methods",
+      "value": "Research synthesis, survey design, business case development, PMO"
+    }
+  ],
+  "stats": [
+    {
+      "value": "30",
+      "label": "customer interviews"
+    },
+    {
+      "value": "1,500",
+      "label": "people surveyed"
+    },
+    {
+      "value": "11M",
+      "label": "households in the sized market"
+    },
+    {
+      "value": "$5M",
+      "label": "first-round investment secured"
+    }
+  ],
+  "problem": {
+    "label": "01 — The problem",
+    "body": "Leadership saw potential in a new home improvement service but had no evidence customers wanted it, would switch to it, or would see it as different. A funding decision depended on that proof.",
+    "sourceLabel": "Source",
+    "source": "Leadership interviews and the investment brief"
+  },
+  "activities": {
+    "label": "02 — Key activities",
+    "items": [
+      {
+        "n": "02.1",
+        "title": "Synthesized what customers said",
+        "body": "Synthesized the findings from 30 in-depth interviews, field trials, competitive audits and journey mapping to learn customer motivations, willingness to adopt, and what would set the offer apart."
+      },
+      {
+        "n": "02.2",
+        "title": "Built the survey on what we heard",
+        "body": "Used the interview findings to set the criteria for a 1,500-person survey and designed the customer attributes for its trade-off questions, so the numbers tested what the conversations suggested."
+      },
+      {
+        "n": "02.3",
+        "title": "Gave leadership a case it could fund",
+        "body": "Co-led the PMO and translated the research and market sizing into the executive business case and board updates. Produced custom survey cuts by attribute and market for VP stakeholders."
+      },
+      {
+        "n": "02.4",
+        "title": "Shaped the pilot offer",
+        "body": "Mapped base and premium versions of the service so leadership could choose what went into the pilot."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Method — 02.1",
+        "value": "Research synthesis"
+      },
+      {
+        "label": "Method — 02.2",
+        "value": "Survey design with the insights and analytics team"
+      }
+    ]
+  },
+  "work": {
+    "desktop": "content/work/service-launch/desktop.html",
+    "mobile": "content/work/service-launch/mobile.html"
+  },
+  "tradeoff": {
+    "label": "04 — The tradeoff",
+    "boxes": [
+      {
+        "tag": "Prioritized",
+        "title": "Qualitative first, then a survey built on it",
+        "body": "The survey tested real hypotheses instead of guessing at them, which made the market size credible to the board.",
+        "strong": true
+      },
+      {
+        "tag": "Deprioritized",
+        "title": "A faster, survey-only read",
+        "body": "Interviews and field trials added weeks before any numbers came back.",
+        "strong": false
+      }
+    ]
+  },
+  "outcome": {
+    "label": "05 — Outcome",
+    "body": "The research produced a segmented, prioritized view of an 11M-household market. Leadership used it to choose which offerings went into the pilot, and the new business unit secured $5M in first-round investment."
+  }
+}

@@ -12,7 +12,7 @@ Still needed from Aishah, as of Dec 9. Build around them with a visible placehol
 ## Content
 - Images for every project slot, plus final captions for the placeholder ones (see `IMAGES.md`).
 - Explorations: about 35 pieces, each with a title and year, plus a URL for coded pieces.
-- Clock start months and lengths for the short project pages are estimates, except Type A Magazine (Sep 2019, 4 months). The values are in each board's `data-clock` tag.
+- Clock start months and lengths for the short project pages: confirmed Dec 10.
 - How this site was built: one line on why each dropped design direction was dropped.
 - Build notes 9.1, the label glossary for home and project pages.
 

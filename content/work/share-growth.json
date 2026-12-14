@@ -1,0 +1,103 @@
+{
+  "title": "Grew share in the target market by changing who the brand reached, not how much it spent.",
+  "clock": "2022-01/5mo",
+  "intro": "A multinational healthcare manufacturer was losing ground in a crowded category with no clear read on what drove physician choice. Research showed physicians pick their tools in training, from the brands their professors teach on. I translated the research into a lifecycle journey map that guided ideation and defined the approach: moving marketing effort to training hospitals. Share in the target market grew.",
+  "meta": [
+    {
+      "label": "Client",
+      "value": "Multinational healthcare manufacturer"
+    },
+    {
+      "label": "Role",
+      "value": "Research synthesis and journey mapping lead"
+    },
+    {
+      "label": "Client teams",
+      "value": "Marketing, sales and leadership teams"
+    },
+    {
+      "label": "Methods",
+      "value": "Research synthesis, segmentation, journey mapping, workshop facilitation"
+    }
+  ],
+  "stats": [
+    {
+      "value": "30+",
+      "label": "physicians interviewed"
+    },
+    {
+      "value": "3",
+      "label": "horizons in the engagement plan, from trainees to patients"
+    },
+    {
+      "value": "5–10%",
+      "label": "share gain in the target market"
+    }
+  ],
+  "problem": {
+    "label": "01 — The problem",
+    "body": "Share was flat in a highly competitive category, and the business couldn't say what drove conversion or loyalty. The default answer was more marketing aimed at early-career physicians. Nobody fully understood why and how physicians form the preferences for tool providers and what can change their perspective.",
+    "sourceLabel": "Source",
+    "source": "Physician interviews and audience segmentation"
+  },
+  "activities": {
+    "label": "02 — Key activities",
+    "items": [
+      {
+        "n": "02.1",
+        "title": "Found where preference forms",
+        "body": "Synthesized interviews with 30+ physicians across career stages. Found that tool preference forms in training, shaped by the brands professors teach on, and that later-career physicians stay reachable through the same channel."
+      },
+      {
+        "n": "02.2",
+        "title": "Mapped the customer lifecycle",
+        "body": "Turned the research into a customer lifecycle journey map for two segments. It showed the friction points and choice drivers the business hadn't recognized, stage by stage."
+      },
+      {
+        "n": "02.3",
+        "title": "Taught the team to keep using it",
+        "body": "Built journey mapping training materials and ran a three-day workshop with 30 client team members. Together we used the map to pick the opportunity areas most likely to move share."
+      },
+      {
+        "n": "02.4",
+        "title": "Turned the map into concepts",
+        "body": "Created low-fidelity concept templates tied to journey stages, so every idea traced back to a moment in the map."
+      }
+    ],
+    "notes": [
+      {
+        "label": "Method — 02.1",
+        "value": "Research synthesis, segmentation"
+      },
+      {
+        "label": "Method — 02.3",
+        "value": "Workshop design and facilitation"
+      }
+    ]
+  },
+  "work": {
+    "desktop": "content/work/share-growth/desktop.html",
+    "mobile": "content/work/share-growth/mobile.html"
+  },
+  "tradeoff": {
+    "label": "04 — The tradeoff",
+    "boxes": [
+      {
+        "tag": "Prioritized",
+        "title": "Partner with professors and training hospitals",
+        "body": "It reaches physicians when their preference forms, and the same channel still reaches them later in their careers.",
+        "strong": true
+      },
+      {
+        "tag": "Deprioritized",
+        "title": "More spend on early-career marketing",
+        "body": "The familiar lever, with budget already behind it. It aimed at the right people at the wrong moment.",
+        "strong": false
+      }
+    ]
+  },
+  "outcome": {
+    "label": "05 — Outcome",
+    "body": "Market share in the target market rose 5–10%, driven by the redesigned physician engagement rather than more marketing spend. Client teams kept using the journey mapping framework and training after the engagement ended."
+  }
+}

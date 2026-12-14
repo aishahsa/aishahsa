@@ -44,7 +44,7 @@ layout: layouts/base.njk
     <span class="m mk"><i><b></b></i>{{ pg.directions.label }}</span>
     <div class="dirs">
       {% for d in pg.directions.items %}
-      <div class="dir"><div class="th th-{{ d.id }}{% if d.chosen %} is-chosen{% endif %}" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div><span class="dir-name">{{ d.name }}</span><span class="m{% if d.chosen %} chosen-tag{% else %} dim{% endif %}">{{ d.note }}</span></div>
+      <div class="dir">{% if d.src %}<div class="th th--img{% if d.chosen %} is-chosen{% endif %}"><button type="button" class="img" data-title="{{ d.name }}" aria-label="{{ explorations.labels.view }}: {{ d.alt }}"><img src="{{ d.src }}" alt="{{ d.alt }}" loading="lazy"></button></div>{% else %}<div class="th th-{{ d.id }}{% if d.chosen %} is-chosen{% endif %}" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div>{% endif %}<span class="dir-name">{{ d.name }}</span><span class="m{% if d.chosen %} chosen-tag{% else %} dim{% endif %}">{{ d.note }}</span></div>
       {% endfor %}
     </div>
   </section>

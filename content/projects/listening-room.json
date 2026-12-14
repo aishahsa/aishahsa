@@ -17,25 +17,22 @@
   ],
   "gallery": [
     {
-      "src": "/assets/images/listening-room/01.jpg",
+      "src": "/assets/images/listening-room/01",
       "span": 12,
       "height": 560,
-      "alt": "",
-      "caption": "01 — One visual language across space and screen."
+      "alt": "Three Listening Room artist posters shown side by side"
     },
     {
-      "src": "/assets/images/listening-room/02.png",
+      "src": "/assets/images/listening-room/02",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "02 — Shapes drawn from how sound moves."
+      "alt": "A series of circular line shapes drawn from sound"
     },
     {
-      "src": "/assets/images/listening-room/03.jpg",
+      "src": "/assets/images/listening-room/03",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "03 — The app extends the room to everyday listening."
+      "alt": "The Listening Room app shown on three phones"
     }
   ]
 }

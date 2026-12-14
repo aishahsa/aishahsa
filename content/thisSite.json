@@ -1,10 +1,10 @@
 {
   "label": "How this site was built",
-  "metaDescription": "I rebuilt my portfolio so a new case takes one text file to publish.",
+  "metaDescription": "I rebuilt my portfolio so it updates straight from the folders on my desktop.",
   "bg": "#1D1A4F",
   "accent": "#F26B3A",
-  "headline": "I rebuilt my portfolio so a new case takes one text file to publish.",
-  "intro": "My old site lived on Squarespace. Every update was manual, so it trailed my work by years and held none of my client work. I moved it to a static site I edit as text files, so that adding a new piece of work to the portfolio site is as easy as chatting with Claude and pulling content from Notion and my desktop.",
+  "headline": "I rebuilt my portfolio so it updates straight from the folders on my desktop.",
+  "intro": "My old site lived on Squarespace. Every update was manual, so it trailed my work by years and held none of my client work. Now the site builds from a folder on my computer. I organize projects, images and copy where I already keep them, and Claude Code turns that folder into pages. No second round of sorting inside a site builder.",
   "meta": [
     {
       "label": "Year",
@@ -65,8 +65,8 @@
       },
       {
         "tag": "Chosen",
-        "title": "Static site on GitHub Pages",
-        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. A new case is one text file. Gave up: client work shares one password, with no view tracking.",
+        "title": "Custom site on GitHub Pages",
+        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. Builds from the same folders I already keep on my desktop. Gave up: client work shares one password, with no view tracking.",
         "chosen": true
       }
     ]
@@ -102,43 +102,57 @@
       {
         "id": "ledger",
         "name": "Ledger",
-        "note": "Dropped — [why]"
+        "note": "Dropped: Too few colors to carry this many projects. Its type made it into the final build.",
+        "src": "/assets/images/how-this-page-was-built/A%20Ledger.png",
+        "alt": "Ledger design direction: type, color and layout system"
       },
       {
         "id": "daylight",
         "name": "Daylight",
-        "note": "Dropped — [why]"
+        "note": "Dropped: Soft gradients fought the heavy type and would have muddied project images.",
+        "src": "/assets/images/how-this-page-was-built/B%20Daylight.png",
+        "alt": "Daylight design direction: type, color and layout system"
       },
       {
         "id": "journal",
         "name": "Field Journal",
-        "note": "Dropped — [why]"
+        "note": "Dropped: The color coding worked, but it read as academic. Too quiet for this much creative work.",
+        "src": "/assets/images/how-this-page-was-built/C%20Field%20Journal.png",
+        "alt": "Field Journal design direction: type, color and layout system"
       },
       {
         "id": "daylight-ledger",
         "name": "Daylight Ledger",
-        "note": "Dropped — [why]"
+        "note": "Dropped: Same problem as Ledger: the palette boxed in every page.",
+        "src": "/assets/images/how-this-page-was-built/D%20Daylight%20Ledger.png",
+        "alt": "Daylight Ledger design direction: type, color and layout system"
       },
       {
         "id": "luminous",
         "name": "Luminous",
-        "note": "Dropped — [why]"
+        "note": "Dropped: Grainy gradients clashed with the type and left no clean base for images.",
+        "src": "/assets/images/how-this-page-was-built/E%20Luminous.png",
+        "alt": "Luminous design direction: type, color and layout system"
       },
       {
         "id": "contrast",
         "name": "High Contrast",
-        "note": "Folded into the next one"
+        "note": "Folded into the next one. Strong color, but no rules yet for how colors work together.",
+        "src": "/assets/images/how-this-page-was-built/F%20High%20Contrast.png",
+        "alt": "High Contrast design direction: type, color and layout system"
       },
       {
         "id": "expanded",
         "name": "High Contrast, expanded",
-        "note": "Chosen",
-        "chosen": true
+        "note": "Chosen: Adds a second ink to every color and rules for how they pair, set in Geist and Geist Mono.",
+        "chosen": true,
+        "src": "/assets/images/how-this-page-was-built/F2%20Expanded%20palette.png",
+        "alt": "High Contrast, expanded design direction: type, color and layout system"
       }
     ]
   },
   "outcome": {
     "label": "05 — Outcome",
-    "body": "The site launches December 10, 2026. Adding a project is now a text file and one publish step, and the client cases sit behind real encryption, images included. Next up: moving Photo 365 off Tumblr and onto the site."
+    "body": "Adding a project now means dropping images into a folder, drafting some text and commiting. The client cases sit behind real encryption, images included. Next up: moving Photo 365 off Tumblr and onto the site."
   }
 }

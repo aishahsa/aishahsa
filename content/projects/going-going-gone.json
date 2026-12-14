@@ -3,7 +3,7 @@
   "title": "Going, Going, Gone",
   "clock": "2019-10/3mo",
   "tagline": "Where my visual language started.",
-  "body": "The brief was to hold type and hierarchy together across 40 pages, not five or ten. I chose travel, something I do a lot, and filled the book with small pieces about being out in the world. The dark blue ground with bright colour felt like stars, like moving through the dark in a plane: one second you're there, the next you're gone. High contrast, bold colour and circles came out of this project, and they still shape my work, including this site.",
+  "body": "The brief was to build a type hierarchy that could scale across 40 pages of any content of our choosing. I  filled the book with small pieces about traveling the world. The dark blue ground with bright colour felt like a combination of the night sky and the crazy sun rises and sunsets are that you can see at 35,000 ft. Like moving through the dark in a plane: one second you're there, the next you're gone. The design language I began exploring here, high contrast, bold colors and circles still shapes my work, including this site, today.",
   "buttons": [],
   "meta": [
     {
@@ -17,46 +17,40 @@
   ],
   "gallery": [
     {
-      "src": "/assets/images/going-going-gone/01.jpg",
+      "src": "/assets/images/going-going-gone/01",
       "span": 12,
       "height": 560,
-      "alt": "",
-      "caption": "01 — [Cover]"
+      "alt": "Dark blue cover reading “around the planet, going going gone”"
     },
     {
-      "src": "/assets/images/going-going-gone/02.jpg",
+      "src": "/assets/images/going-going-gone/02",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "02 — [Spread]"
+      "alt": "A spread about packing, with orange circles and fine line drawings"
     },
     {
-      "src": "/assets/images/going-going-gone/03.jpg",
+      "src": "/assets/images/going-going-gone/03",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "03 — [Spread]"
+      "alt": "A text spread with a large radiating circle"
     },
     {
-      "src": "/assets/images/going-going-gone/04.jpg",
+      "src": "/assets/images/going-going-gone/04",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "04 — [Detail]"
+      "alt": "Pages from the publication laid out together"
     },
     {
-      "src": "/assets/images/going-going-gone/05.jpg",
+      "src": "/assets/images/going-going-gone/05",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "05 — [Detail]"
+      "alt": "A spread with a diagonal line of outlined circles"
     },
     {
-      "src": "/assets/images/going-going-gone/06.jpg",
+      "src": "/assets/images/going-going-gone/06",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "06 — [Detail]"
+      "alt": "A spread about photography with red concentric rings"
     }
   ]
 }

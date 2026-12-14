@@ -17,46 +17,40 @@
   ],
   "gallery": [
     {
-      "src": "/assets/images/analysis-and-emotion/01.jpg",
+      "src": "/assets/images/analysis-and-emotion/01",
       "span": 12,
       "height": 560,
-      "alt": "",
-      "caption": "01 — [Analysis and emotion, side by side]"
+      "alt": "Minard’s map of Napoleon’s 1812 march, above a written note on the redesign"
     },
     {
-      "src": "/assets/images/analysis-and-emotion/02.jpg",
+      "src": "/assets/images/analysis-and-emotion/02",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "02 — [Piece]"
+      "alt": "The march rebuilt as scattered black and tan blocks"
     },
     {
-      "src": "/assets/images/analysis-and-emotion/03.jpg",
+      "src": "/assets/images/analysis-and-emotion/03",
       "span": 6,
       "height": 340,
-      "alt": "",
-      "caption": "03 — [Piece]"
+      "alt": "A chart of coloured bars and dots"
     },
     {
-      "src": "/assets/images/analysis-and-emotion/04.jpg",
+      "src": "/assets/images/analysis-and-emotion/04",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "04 — [Detail]"
+      "alt": "A green drawing of branching lines and circles"
     },
     {
-      "src": "/assets/images/analysis-and-emotion/05.jpg",
+      "src": "/assets/images/analysis-and-emotion/05",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "05 — [Detail]"
+      "alt": "A faint grid of fine lines"
     },
     {
-      "src": "/assets/images/analysis-and-emotion/06.jpg",
+      "src": "/assets/images/analysis-and-emotion/06",
       "span": 4,
       "height": 260,
-      "alt": "",
-      "caption": "06 — [Detail]"
+      "alt": "A grid of tall narrow rectangles"
     }
   ]
 }

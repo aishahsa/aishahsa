@@ -3,23 +3,47 @@ layout: layouts/base.njk
 ---
 {% set m = item.meta %}{% set pg = item.page %}
 <div class="colorpage">
-{% clock pg.clock, "half" %}
 <main class="page">
-  <section class="phero g">
-    <div class="phero-col phero-col--short">
+  <section class="phero g phero--short">
+    <div class="phero-head">
       <a href="/" class="m mk back"><i><b></b></i>Projects</a>
       <h1 class="h1-short">{{ pg.title }}</h1>
       <p class="lede lede--tag">{{ pg.tagline }}</p>
+    </div>
+    <div class="phero-clock">{% clock pg.clock, "side" %}</div>
+    <div class="phero-col">
       <p class="p body-short">{{ pg.body }}</p>
       {% for b in pg.buttons %}{% set l = b.label %}{% set url = b.url %}{% set cls = "btn btn--" + b.style %}{% include "partials/link.njk" %}{% endfor %}
     </div>
-    <div class="note meta-note">
-      {% for x in pg.meta %}<span><span class="k">{{ x.label }}</span>{{ x.value }}</span>{% endfor %}
+    <div class="meta-col">
+      <div class="note meta-note">
+        {% for x in pg.meta %}<span><span class="k">{{ x.label }}</span>{{ x.value }}</span>{% endfor %}
+      </div>
     </div>
   </section>
 
   <div class="rule"></div>
   <div class="gallery">
+    {% if pg.grid %}
+    {% macro tile(fig) %}
+    <figure class="mfig" style="--ar:{{ fig.ar }}">
+      <div class="media">{% include "partials/media.njk" %}</div>
+      <figcaption class="m pcap mcap">{{ fig.caption }}</figcaption>
+    </figure>
+    {% endmacro %}
+    <div class="mosaic">
+      {% for b in pg.grid | folder | mosaic %}
+      {% if b.tall %}
+      <div class="mblock{% if b.tallFirst %} mblock--tall-first{% endif %}" style="--k:{{ b.k }};--j:{{ b.j }}">
+        <div class="mstack">{% for f in b.wide %}{{ tile(f) }}{% endfor %}</div>
+        {{ tile(b.tall) }}
+      </div>
+      {% else %}
+      <div class="mrow">{% for f in b.items %}{{ tile(f) }}{% endfor %}</div>
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
     {% for row in pg.gallery | rows %}
     <div class="frow">
       {% for fig in row %}
@@ -30,6 +54,19 @@ layout: layouts/base.njk
       {% endfor %}
     </div>
     {% endfor %}
+    {% if pg.carousel %}
+    <div class="carousel carousel--row">
+      <div class="carousel-track" tabindex="0" role="region" aria-label="{{ pg.title }} screens">
+        {% for fig in pg.carousel %}
+        <figure class="slide" style="--ar:{{ fig.src | ratio or 1.6 }}">
+          <div class="media">{% include "partials/media.njk" %}</div>
+          <figcaption class="m pcap">{{ fig.caption }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      {% include "partials/carousel-nav.njk" %}
+    </div>
+    {% endif %}
   </div>
 </main>
 {% set nextHref = "/projects/" + item.next.slug + "/" %}{% set nextLabel = site.labels.nextProject %}{% set nextTitle = item.next.title %}{% set nextBg = item.next.bg or "#FFFFFF" %}{% set nextInk = item.next.text | ink %}{% set nextAccent = item.next.accent or "#0A0A0A" %}

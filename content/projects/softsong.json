@@ -1,17 +1,13 @@
 {
   "metaDescription": "Turn any song into a moving field of colour. My way to pretend I have synesthesia.",
   "title": "SoftSong",
+  "clock": "2025-01/3mo",
   "lede": "Turn any song into a moving field of colour. My way to pretend I have synesthesia.",
   "buttons": [
     {
       "label": "Open the tool ↗",
       "url": "https://aishahsa.github.io/softsong/index.html",
       "style": "solid"
-    },
-    {
-      "label": "View the code ↗",
-      "url": null,
-      "style": "outline"
     }
   ],
   "meta": [
@@ -25,10 +21,9 @@
     }
   ],
   "hero": {
-    "src": "/assets/images/softsong/01.jpg",
+    "src": "/assets/images/softsong/01",
     "kind": "image",
-    "alt": "SoftSong turning a song's cover art into a field of colour",
-    "caption": "Fig. 1 — the blue got here before the song did."
+    "alt": "SoftSong turning a song's cover art into a field of colour"
   },
   "sections": [
     {
@@ -59,18 +54,16 @@
       "label": "03 — Screens",
       "figures": [
         {
-          "src": "/assets/images/softsong/02.jpg",
+          "src": "/assets/images/softsong/02",
           "kind": "image",
           "span": 7,
-          "alt": "Screenshot of one song's colour field",
-          "caption": "[Screenshot: one song's colour field]"
+          "alt": "Screenshot of one song's colour field"
         },
         {
-          "src": null,
+          "src": "/assets/images/softsong/03",
           "kind": "image",
           "span": 5,
-          "alt": "",
-          "caption": "[Screenshot: three songs side by side]"
+          "alt": "Screenshot of the colour field for F.I.S.H – ECLESIA by Naïka"
         }
       ]
     },

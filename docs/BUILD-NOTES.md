@@ -31,7 +31,7 @@ Source: canvas comments, Notion decision log
 
 **2.1** Grid: 1440 desktop, 12 columns, 24px gutters, 80px side margins.
 
-**2.2** Sections: 1px rule on top, 16px above the label, 104px below the content.
+**2.2** Sections: 1px rule on top, 16px above the label, 104px below the content. On mobile: 12px above the label, 64px below. The space under a page's last section may vary. *Updated Dec 10.*
 
 **2.3** Figure captions sit below the image, never on top of it. Case figures: one shared .cap class, so a caption always sits 40px under its figure. Project-page images: caption 10px under the image, in Geist Mono 12px.From the C/03 Fig. 03a comment; updated Dec 7 when every caption moved below its image.
 
@@ -46,6 +46,12 @@ Source: canvas comments, Notion decision log
 **2.8** Figures span the full content width. Sections align children to the start, so every figure wrapper needs align-self:stretch. Diagrams with a connecting line keep equal-size circles centred on that line. *From the C/04 evidence-chain comment.*
 
 **2.9** Wide maps scroll sideways, on desktop too. Give the map its natural width (the C/02 journey map is 2400px), wrap it in a frame that scrolls horizontally, and keep the row-label column sticky with the page background behind it. Stage names stick to the left edge of their stage while it's in view. Legend and caption sit outside the scrolling frame.From the C/02 journey map: 22 columns at 1280px was too squished.
+
+**2.10** Column width: text is never wider than 8 of the 12 columns. Margin notes sit in columns 10 to 12. *From the S3 system board; added Dec 10.*
+
+**2.11** Project page titles: "Projects" sits 166px below the header on every project page, matching Today, Tomorrow Clock. The title block and clock share one row; the description and Year/Type start together on the next, so text length never moves the title. *Decided Dec 10.*
+
+**2.12** Image spacing: images that belong together sit 16px apart, 8px on mobile, across rows, galleries, mosaics, carousels, strips and Explorations (the --img-gap token). Breaks between sections stay 104px, 64px on mobile. Caption distances follow 2.3. *Decided Dec 10.*
 
 ## 03 Type
 
@@ -67,7 +73,7 @@ Source: canvas comments, Notion decision log
 
 **4.3** Inputs live in the tag: data-clock="YYYY-MM/Nmo". Desktop values: cx 1150, cy 440, R 230. Generate the drawing from the tag, don't hand-place it.
 
-**4.4** Scope and size: client cases get the full clock (4.3 values). The 10 short project pages get the same drawing at half size, top right: scale .5 from origin (1300, 100), so it clears the Year/Type column. Feature project pages (Sunscape, SoftSong, The Archive of Happiness) keep their hero drawing for now. Short-page start months and lengths are estimates until Aishah confirms them. *Updated Dec 7.*
+**4.4** Scope and size: client cases use the full clock (4.3 values) at three quarters size, a 344px ring on a 1440 screen. On project pages the ring fills the height from 24px under the header to the bottom of the subheader (the lede on feature pages), up to the width of columns 9–12. If the accent ring sits at the top, the big ring shrinks so the accent clears the header line. Both are 96px on mobile. On project pages it sits above Year/Type with its left edge on that rule; on cases it stays inside the right margin. Short and feature page start months and lengths are estimates until Aishah confirms them. *Updated Dec 10.*
 
 ## 05 Colour
 
@@ -75,7 +81,7 @@ Source: canvas comments, Notion decision log
 
 **5.2** Dark text on C/02 and C/04, white text on C/01 and C/03.
 
-**5.3** Links to colour pages are filled cards. On Projects and About, every link to a page with its own colour is a block filled with that page's main colour, using its accent for the rings and dot, and the page's text colour (dark on chartreuse, sky, butter, lavender and marigold; white on the rest). The index page around them stays black or white. Pages without a colour (Photo 365) get a 1px ink outline. *Decided Dec 7.*
+**5.3** Links to colour pages are filled cards. On Projects and About, every link to a page with its own colour is a block filled with that page's main colour, using its accent for the rings and dot, and the page's text colour (dark on chartreuse, sky, butter, lavender and marigold; white on the rest). The index page around them stays black or white. Pages without a colour (Photo 365) get a plain white block with near-black text (updated Dec 10). *Decided Dec 7.*
 
 **5.4** Reserved: powder + purple for C/05. Don't use it elsewhere.
 
@@ -111,9 +117,9 @@ Source: canvas comments, Notion decision log
 
 ## 08 Mobile
 
-**8.1** Breakpoint: one column below 768px, 20px side margins.
+**8.1** Breakpoint: one column below 768px, 20px side margins. This replaces the system board's 4-column phone grid. Margin notes move under the item they belong to. *Updated Dec 10.*
 
-**8.2** Clock: small, beside the sector label at the top right of the hero (about 13% of desktop size). Same inputs, same drawing. *Updated Dec 7 to match the mobile cases.*
+**8.2** Clock: 96px ring. Cases: top right of the hero, above the sector label. Project pages: above Year/Type. Same inputs, same drawing. *Updated Dec 7 to match the mobile cases.*
 
 **8.3** Stat circles: two per row in a 2×2 grid, 165px. *Updated Dec 7 to match the mobile cases.*
 
