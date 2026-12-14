@@ -43,7 +43,7 @@
   ],
   "problem": {
     "label": "01 — The problem",
-    "body": "Updating Squarespace meant rebuilding layouts by hand, so new work stayed off the site. Four years of client work never made it on. A portfolio that trails your work undersells it, and most readers give it under a minute."
+    "body": "Updating Squarespace meant rebuilding layouts by hand, so new work stayed off the site."
   },
   "options": {
     "label": "02 — Options considered",
@@ -66,7 +66,7 @@
       {
         "tag": "Chosen",
         "title": "Custom site on GitHub Pages",
-        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. Builds from the same folders I already keep on my desktop. Gave up: view tracking.",
+        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. Builds from the same folders I already keep on my desktop.",
         "chosen": true
       }
     ]
@@ -76,54 +76,50 @@
     "items": [
       {
         "n": "03.1",
-        "title": "Set the structure before the look",
-        "body": "Sitemap and grey wireframes first, so every hierarchy call was argued before any colour showed up."
+        "title": "Set the structure and content before the look",
+        "body": "Outlined the sitemap and drafted the content for each experiment and project, so that each potential design direction could be evaluated against the actual content."
       },
       {
         "n": "03.2",
-        "title": "Diverged on seven directions",
-        "body": "Each judged on what it tells a hiring manager in ten seconds, and what it risks."
+        "title": "Design direction exploration",
+        "body": "Gathered inspiration from past work, friends, the art exhibitions in nyc and diverged into 7 different design directions."
       },
       {
         "n": "03.3",
-        "title": "Directed the AI tools",
-        "body": "Claude Design drafted in a shared canvas. I edited copy on the canvas and left comments for everything else. Every rule went onto one Build notes board that Claude Code reads before it builds."
-      },
-      {
-        "n": "03.4",
-        "title": "Built one system for every page",
-        "body": "Fixed type and spacing, 21 colour pairs and one case template. The hero circles are a clock of when each project ran: I moved a lot growing up, so I notice how time works in relation to place."
+        "title": "Converge and build",
+        "body": "Took the final design direction and drafted the layout and structure for each of the key page types, defined key build notes and approaches to build out the site."
       }
+
     ]
   },
   "directions": {
-    "label": "04 — Directions, including the dropped ones",
+    "label": "04 — Design directions explored",
     "items": [
       {
         "id": "ledger",
         "name": "Ledger",
-        "note": "Dropped: Too few colors to carry this many projects. Its type made it into the final build.",
+        "note": "Dropped: Too few colors to scale in a logical way. Its typeface made it into the final build.",
         "src": "/assets/images/how-this-page-was-built/A%20Ledger.png",
         "alt": "Ledger design direction: type, color and layout system"
       },
       {
         "id": "daylight",
         "name": "Daylight",
-        "note": "Dropped: Soft gradients fought the heavy type and would have muddied project images.",
+        "note": "Dropped: Soft gradients fought the heavy type and it was challanging to see project images on the gradient backgrounds.",
         "src": "/assets/images/how-this-page-was-built/B%20Daylight.png",
         "alt": "Daylight design direction: type, color and layout system"
       },
       {
         "id": "journal",
         "name": "Field Journal",
-        "note": "Dropped: The color coding worked, but it read as academic. Too quiet for this much creative work.",
+        "note": "Dropped: The color coding worked, but it read as too academic and rigid and a bit boring.",
         "src": "/assets/images/how-this-page-was-built/C%20Field%20Journal.png",
         "alt": "Field Journal design direction: type, color and layout system"
       },
       {
         "id": "daylight-ledger",
         "name": "Daylight Ledger",
-        "note": "Dropped: Same problem as Ledger: the palette boxed in every page.",
+        "note": "Dropped: Too few colors to scale in a logical way, but the interplay between the color of the landing pages and full page was intersting.",
         "src": "/assets/images/how-this-page-was-built/D%20Daylight%20Ledger.png",
         "alt": "Daylight Ledger design direction: type, color and layout system"
       },
@@ -153,6 +149,6 @@
   },
   "outcome": {
     "label": "05 — Outcome",
-    "body": "Adding a project now means dropping images into a folder, drafting some text and committing. Next up: moving Photo 365 off Tumblr and onto the site."
+    "body": "Adding a project now means dropping images into a folder, drafting some text and committing."
   }
 }
