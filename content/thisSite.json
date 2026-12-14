@@ -30,7 +30,7 @@
     },
     {
       "value": "4",
-      "label": "Client cases, encrypted"
+      "label": "Client cases, anonymized"
     },
     {
       "value": "7",
@@ -66,7 +66,7 @@
       {
         "tag": "Chosen",
         "title": "Custom site on GitHub Pages",
-        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. Builds from the same folders I already keep on my desktop. Gave up: client work shares one password, with no view tracking.",
+        "body": "Free, already hosts SoftSong and Sunscape, takes my domain. Builds from the same folders I already keep on my desktop. Gave up: view tracking.",
         "chosen": true
       }
     ]
@@ -153,6 +153,6 @@
   },
   "outcome": {
     "label": "05 — Outcome",
-    "body": "Adding a project now means dropping images into a folder, drafting some text and commiting. The client cases sit behind real encryption, images included. Next up: moving Photo 365 off Tumblr and onto the site."
+    "body": "Adding a project now means dropping images into a folder, drafting some text and committing. Next up: moving Photo 365 off Tumblr and onto the site."
   }
 }

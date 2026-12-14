@@ -1,0 +1,9 @@
+{# The drawing at the top of each Client Work card, one per case #}
+<span class="cart cart--{{ c.slug }}" aria-hidden="true">
+  {% if c.slug == "platform-roadmap" %}<i class="line"></i><i class="stop"></i><i class="stop"></i><i class="stop"></i><i class="goal"></i>
+  {% elif c.slug == "share-growth" %}<i class="outer"></i><i class="inner"></i><i class="core"></i>
+  {% elif c.slug == "product-validation" %}<i></i><i></i><i></i><i></i>
+  {% elif c.slug == "service-launch" %}{# 12 x 4 dots; the marked ones make the shape of the market found #}
+    {% for row in ["000000000000", "000001100000", "000011110000", "000001100000"] %}{% for d in row %}<i{% if d == "1" %} class="on"{% endif %}></i>{% endfor %}{% endfor %}
+  {% endif %}
+</span>

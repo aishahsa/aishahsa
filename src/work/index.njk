@@ -3,23 +3,29 @@ layout: layouts/index.njk
 title: "Client Work — Aishah"
 navKey: work
 noindex: true
-noFooter: true
 permalink: /work/index.html
 ---
 <section class="hero hero--work g">
   <div class="hero-col">
     <span class="m ink">{{ workIndex.label }}</span>
     <h1>{{ workIndex.headline }}</h1>
-    <p class="lede lede--muted">{{ workIndex.note }}</p>
-  </div>
-  <div class="clist">
-    <span class="m ink clist-label">{{ workIndex.listLabel }}</span>
-    {% for c in pages.cases %}
-    <a class="crow" href="/work/{{ c.slug }}/" style="--marker:{{ c.marker }}">
-      <span class="cmark" aria-hidden="true"><span class="cring"></span><span class="cdot"></span></span>
-      <span class="ctext"><span class="m">{{ c.sector }}</span><span class="cprob">{{ c.problem }}</span></span>
-      <span class="aarrow" aria-hidden="true">→</span>
-    </a>
-    {% endfor %}
+    <p class="lede">{{ workIndex.note }}</p>
   </div>
 </section>
+
+<div class="g sec-label"><span class="m ink">{{ workIndex.label }}</span></div>
+<div class="cgrid">
+  {% for item in pages.casePages %}{% set c = item.meta %}
+  <a class="ccard" href="/work/{{ c.slug }}/" style="--bg:{{ c.bg }};--accent:{{ c.accent }};--fg:{{ c.text | ink }};--fg-rgb:{{ c.text | ink | rgb }}">
+    {% include "partials/case-art.njk" %}
+    <span class="cbody">
+      <span class="ctext">
+        <span class="m csector"><i></i>{{ c.sector }}</span>
+        <span class="ctitle">{{ item.page.title }}</span>
+        {% for x in item.page.meta %}{% if x.label == "Role" %}<span class="crole">{{ x.value }}</span>{% endif %}{% endfor %}
+      </span>
+      <span class="carrow" aria-hidden="true">→</span>
+    </span>
+  </a>
+  {% endfor %}
+</div>
