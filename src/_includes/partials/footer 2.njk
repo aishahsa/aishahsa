@@ -1,6 +1,0 @@
-<footer class="foot g">
-  <span class="contact">
-    {% if site.contact.email %}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% else %}<span class="todo">[email needed]</span>{% endif %}
-    {% set l = site.contact.linkedin.label %}{% set url = site.contact.linkedin.url %}{% set cls = "" %}{% include "partials/link.njk" %}
-  </span>
-</footer>
