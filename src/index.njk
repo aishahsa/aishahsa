@@ -1,57 +1,110 @@
 ---
-layout: layouts/index.njk
-title: "Projects — Aishah"
-description: "{{ home.intro }}"
-navKey: projects
+layout: layouts/landing.njk
+description: "{{ landing.tagline }}"
 permalink: /index.html
+eleventyComputed:
+  title: "Aishah — {{ landing.tagline }}"
 ---
-<section class="hero g">
-  <div class="hero-col">
-    <span class="m ink">{{ home.label }}</span>
-    <h1>{{ home.headline }}</h1>
-    <p class="lede">{{ home.intro }}</p>
-  </div>
-</section>
+<div class="stage">
+  <h1 class="stage-line">{{ landing.tagline }}</h1>
+  <svg class="stage-art" viewBox="0 120 1920 960" aria-hidden="true" focusable="false">
+    <g class="dots" fill="#3A3A3A">
+      {%- for row in range(0, 9) %}{% for col in range(0, 15) %}
+      <circle cx="{{ 120 + col * 120 }}" cy="{{ 120 + row * 120 }}" r="2.4"/>
+      {%- endfor %}{% endfor %}
+    </g>
+    <g class="shapes">
+      <circle class="shape shape--blue" cx="1440" cy="480" r="240" fill="#1F3FD6"/>
+      <circle class="shape shape--marigold" cx="1680" cy="840" r="120" fill="#F5B921"/>
+      <circle class="shape shape--pink" cx="1080" cy="840" r="180" fill="#F25FA8"/>
+      <circle class="shape shape--lime" cx="1200" cy="360" r="60" fill="#C8E83A"/>
+      <circle class="shape shape--mint" cx="840" cy="480" r="120" fill="#A6E8C8"/>
+      <circle class="shape shape--coral" cx="600" cy="720" r="60" fill="#F26B3A"/>
+      <circle class="shape shape--white" cx="480" cy="360" r="30" fill="#FFFFFF"/>
+      <circle class="shape shape--red" cx="1560" cy="240" r="30" fill="#E8504A"/>
+      <circle class="shape shape--lime-ring" cx="1800" cy="480" r="58.75" fill="none" stroke="#B2FF00" stroke-width="2.5"/>
+      <circle class="shape shape--sky" cx="1320" cy="960" r="60" fill="#5BB8F0"/>
+      <circle class="shape shape--lavender" cx="720" cy="960" r="30" fill="#C9B8F5"/>
+      <circle class="shape shape--white-ring" cx="360" cy="840" r="119.58" fill="none" stroke="#FFFFFF" stroke-width="0.84"/>
+      <circle class="shape shape--butter" cx="960" cy="240" r="30" fill="#F7E07A"/>
+      <circle class="shape shape--orange" cx="1440" cy="480" r="21" fill="#FF9900"/>
+      <circle class="shape shape--cobalt" cx="1080" cy="840" r="21" fill="#1700EB"/>
+      <circle class="shape shape--green" cx="240" cy="600" r="30" fill="#25F48C"/>
+    </g>
+  </svg>
+  <script>
+  // Every load: each colour is drawn as a solid and an outline, COPIES times over, each with a random size and place.
+  // Runs before first paint. The circles written above are only the no-script fallback.
+  (function () {
+    var svg = document.currentScript.previousElementSibling, group = svg.querySelector(".shapes");
+    var NS = "http://www.w3.org/2000/svg", GROW = 24, MAX = 350, STROKE = 1.5;   // GROW: px the diameter gains on hover
+    var rnd = function (a, b) { return a + Math.random() * (b - a); };
+    var shuffle = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+    var colours = ["#1F3FD6","#F5B921","#F25FA8","#C8E83A","#A6E8C8","#F26B3A","#FFFFFF","#E8504A","#B2FF00","#5BB8F0","#C9B8F5","#F7E07A","#FF9900","#1700EB","#25F48C"];
+    var COPIES = 2;                                            // sets of 30 (one solid + one outline per colour)
+    var pool = [350,240,120,120,120,90,90,60,60,60,60,42,42,42,42];
+    var sizes = []; for (var n = 0; n < 2 * COPIES; n++) sizes = sizes.concat(pool);
+    var jobs = [];
+    for (var n = 0; n < COPIES; n++) colours.forEach(function (c) { jobs.push({ c: c, ring: false }); jobs.push({ c: c, ring: true }); });
+    shuffle(jobs).forEach(function (j, i) { j.d = Math.min(MAX, sizes[i] * rnd(.85, 1.15)); });
+    jobs.sort(function (a, b) { return b.d - a.d; });          // big ones first, so small ones sit on top
 
-<div class="g sec-label"><span class="m ink">{{ home.currentLabel }}</span></div>
-<div class="g cards">
-  {% for meta in pages.projects %}{% if meta.current %}
-  <a class="card" href="/projects/{{ meta.slug }}/" style="--bg:{{ meta.bg }};--accent:{{ meta.accent }};--fg:{{ meta.text | ink }}">
-    <div class="card-art">{% include "partials/art-" + meta.slug + ".njk" %}</div>
-    <div class="card-body">
-      <span class="card-text">
-        <span class="m card-meta"><span class="dot"></span>{{ meta.year }} — {{ meta.type }}</span>
-        <span class="card-title">{{ meta.title }}</span>
-        <span class="card-line">{{ meta.oneLiner }}</span>
-      </span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </div>
-  </a>
-  {% endif %}{% endfor %}
-</div>
+    // Keep the tagline clear: measure it, then convert its box to the svg's 1920-wide coordinates
+    var line = svg.parentNode.querySelector(".stage-line").getBoundingClientRect(), s = svg.getBoundingClientRect(), k = 1920 / s.width;
+    var text = { x0: (line.left - s.left) * k - 40, x1: (line.right - s.left) * k + 40, y0: 120 + (line.top - s.top) * k - 40, y1: 120 + (line.bottom - s.top) * k + 40 };
+    var box = { x0: 0, x1: 1920, y0: 120, y1: 1080 };
+    var hitsText = function (x, y, r) {
+      var dx = x - Math.max(text.x0, Math.min(x, text.x1)), dy = y - Math.max(text.y0, Math.min(y, text.y1));
+      return dx * dx + dy * dy < r * r;
+    };
+    // Circles are centred on the dot grid (every 120 units) and may overlap; they stay inside the field and off the tagline
+    var dots = []; for (var gy = 0; gy < 9; gy++) for (var gx = 0; gx < 15; gx++) dots.push({ x: 120 + gx * 120, y: 120 + gy * 120 });
+    group.textContent = "";
+    var made = [];
+    jobs.forEach(function (j) {
+      var d = j.d, spot = null;
+      while (!spot && d > 20) {
+        var r = d / 2, ok = dots.filter(function (c) {
+          return c.x - r >= box.x0 + 10 && c.x + r <= box.x1 - 10 && c.y - r >= box.y0 + 10 && c.y + r <= box.y1 - 10 && !hitsText(c.x, c.y, r);
+        });
+        if (ok.length) { var c = ok[Math.floor(Math.random() * ok.length)]; spot = { x: c.x, y: c.y, r: r }; } else d *= .9;
+      }
+      if (!spot) return;
+      var el = document.createElementNS(NS, "circle");
+      el.setAttribute("class", "shape");
+      el.setAttribute("cx", spot.x.toFixed(1)); el.setAttribute("cy", spot.y.toFixed(1));
+      el.dataset.d = (spot.r * 2).toFixed(1);                   // diameter in svg units
+      if (j.ring) { el.setAttribute("r", spot.r.toFixed(1)); el.setAttribute("fill", "none"); el.setAttribute("stroke", j.c); el.setAttribute("stroke-width", STROKE); el.setAttribute("vector-effect", "non-scaling-stroke"); }
+      else { el.setAttribute("r", spot.r.toFixed(1)); el.setAttribute("fill", j.c); }
+      group.appendChild(el); made.push(el);
+    });
+    // Hover growth is a fixed number of pixels, so small circles visibly grow too
+    var grow = function () {
+      var px = svg.getBoundingClientRect().width / 1920;
+      made.forEach(function (el) { el.style.setProperty("--grow", 1 + GROW / (el.dataset.d * px)); });
+    };
+    grow(); addEventListener("resize", grow);
 
-<div class="g sec-label"><span class="m ink">{{ home.archiveLabel }}</span></div>
-<div class="g archive">
-  <div class="arows">
-    {% for meta in pages.projects %}{% if not meta.current %}
-    {% if meta.bg %}
-    <a class="arow" href="/projects/{{ meta.slug }}/" style="--bg:{{ meta.bg }};--accent:{{ meta.accent }};--fg:{{ meta.text | ink }}">
-      <span class="amark" aria-hidden="true"><span class="ring"></span><span class="pip"></span></span>
-      <span class="m">{{ meta.year }}</span>
-      <span class="atitle">{{ meta.title }}</span>
-      <span class="atype">{{ meta.type }}</span>
-      <span class="aarrow" aria-hidden="true">{{ meta.arrow }}</span>
-    </a>
-    {% else %}
-    <a class="arow arow--plain" href="/projects/{{ meta.slug }}/">
-      <span class="amark" aria-hidden="true"></span>
-      <span class="m">{{ meta.yearShort or meta.year }}</span>
-      <span class="atitle">{{ meta.title }}</span>
-      <span class="atype">{{ meta.type }}</span>
-      <span class="aarrow" aria-hidden="true">{{ meta.arrow }}</span>
-    </a>
-    {% endif %}
-    {% endif %}{% endfor %}
-  </div>
-  <div class="note archive-note"><span>{{ home.archiveNote }}</span></div>
+    // Trail: a circle reacts when the pointer passes within REACH px of its edge, then holds for HOLD ms before settling
+    var REACH = 50, HOLD = 350, last = null, timers = new Map();
+    var still = matchMedia("(prefers-reduced-motion: reduce)");
+    addEventListener("pointermove", function (e) {
+      if (e.pointerType === "touch" || still.matches) return;
+      var box = svg.getBoundingClientRect(), px = box.width / 1920;
+      var from = last || { x: e.clientX, y: e.clientY }, vx = e.clientX - from.x, vy = e.clientY - from.y, len = vx * vx + vy * vy;
+      last = { x: e.clientX, y: e.clientY };
+      made.forEach(function (el) {
+        // distance from the circle to the whole stretch travelled, so a fast sweep skips nothing
+        var cx = box.left + el.cx.baseVal.value * px, cy = box.top + (el.cy.baseVal.value - 120) * px;
+        var f = len ? Math.max(0, Math.min(1, ((cx - from.x) * vx + (cy - from.y) * vy) / len)) : 0;
+        if (Math.hypot(cx - from.x - f * vx, cy - from.y - f * vy) - el.dataset.d * px / 2 > REACH) return;
+        el.classList.add("is-near");
+        clearTimeout(timers.get(el));
+        timers.set(el, setTimeout(function () { el.classList.remove("is-near"); }, HOLD));
+      });
+    });
+    // Don't draw a line across the screen when the pointer leaves and comes back elsewhere
+    document.documentElement.addEventListener("pointerleave", function () { last = null; });
+  })();
+  </script>
 </div>

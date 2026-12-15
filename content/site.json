@@ -1,7 +1,7 @@
 {
   "name": "Aishah",
   "nav": [
-    { "label": "Projects", "href": "/", "key": "projects" },
+    { "label": "Projects", "href": "/projects/", "key": "projects" },
     { "label": "Explorations", "href": "/explorations/", "key": "explorations" },
     { "label": "Client Work", "href": "/work/", "key": "work" },
     { "label": "About", "href": "/about/", "key": "about" },

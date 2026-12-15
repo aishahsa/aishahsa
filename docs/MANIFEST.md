@@ -6,7 +6,8 @@ Every page on the site, the board it is built from, and how the pages connect. B
 
 | URL | Page | Desktop board | Mobile board | Notes |
 |---|---|---|---|---|
-| `/` | Projects | `structural/SP-Home.html` | `structural/S3-Mobile-A.html` (screen 1) | Two current projects as filled cards, then the archive list in the order below. Footer: email, LinkedIn below it. |
+| `/` | Landing | Aishah's static mockup (Dec 14) | Same page | One screen, no scroll: tagline and circle field below the nav. No footer. |
+| `/projects/` | Projects | `structural/SP-Home.html` | `structural/S3-Mobile-A.html` (screen 1) | Two current projects as filled cards, then the archive list in the order below. Footer: email, LinkedIn below it. |
 | `/explorations/` | Explorations | `structural/SP-Explorations.html` | `structural/S3-Mobile-B.html` (screen 1) | One scrolling gallery, about 35 pieces. Clicking a piece opens the lightbox: `structural/S3-Explorations-Open.html`. No piece pages. Grid content is placeholder until the real pieces are in. |
 | `/work/` | Client Work | `structural/C-Password.html` | `structural/S3-Mobile-A.html` (screen 2) | Public. No password field. The four problem statements link straight to the cases. |
 | `/about/` | About | `structural/SP-About.html` | `structural/S3-Mobile-A.html` (screen 3) | The only page that may say the employer name (background timeline). |

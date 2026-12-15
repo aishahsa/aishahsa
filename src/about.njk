@@ -10,12 +10,12 @@ noFooter: true
   <div class="hero-col hero-col--about">
     <span class="m ink">{{ about.label }}</span>
     <h1>{{ about.headline }}</h1>
-    <p class="lede lede--wide">{{ about.intro }}</p>
   </div>
 </section>
 
 <section class="g sec sec--index">
   <span class="m ink label">{{ about.background.label }}</span>
+  <p class="lede bg-intro">{{ about.intro }}</p>
   <div class="tls">
     {% for r in about.background.rows %}
     <div class="tl"><span class="m tl-when">{{ r.when }}</span><span class="tl-org">{{ r.org }}</span><span class="tl-roles">{% for x in r.roles %}{{ x | safe }}{% if not loop.last %}<br>{% endif %}{% endfor %}</span></div>

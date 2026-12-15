@@ -1,0 +1,57 @@
+---
+layout: layouts/index.njk
+title: "Projects — Aishah"
+description: "{{ home.intro }}"
+navKey: projects
+permalink: /projects/index.html
+---
+<section class="hero g">
+  <div class="hero-col hero-col--projects">
+    <span class="m ink">{{ home.label }}</span>
+    <h1>{{ home.headline }}</h1>
+    <p class="lede">{{ home.intro }}</p>
+  </div>
+</section>
+
+<div class="g sec-label"><span class="m ink">{{ home.currentLabel }}</span></div>
+<div class="g cards">
+  {% for meta in pages.projects %}{% if meta.current %}
+  <a class="card" href="/projects/{{ meta.slug }}/" style="--bg:{{ meta.bg }};--accent:{{ meta.accent }};--fg:{{ meta.text | ink }}">
+    <div class="card-art">{% include "partials/art-" + meta.slug + ".njk" %}</div>
+    <div class="card-body">
+      <span class="card-text">
+        <span class="m card-meta"><span class="dot"></span>{{ meta.year }} — {{ meta.type }}</span>
+        <span class="card-title">{{ meta.title }}</span>
+        <span class="card-line">{{ meta.oneLiner }}</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </div>
+  </a>
+  {% endif %}{% endfor %}
+</div>
+
+<div class="g sec-label"><span class="m ink">{{ home.archiveLabel }}</span></div>
+<div class="g archive">
+  <div class="arows">
+    {% for meta in pages.projects %}{% if not meta.current %}
+    {% if meta.bg %}
+    <a class="arow" href="/projects/{{ meta.slug }}/" style="--bg:{{ meta.bg }};--accent:{{ meta.accent }};--fg:{{ meta.text | ink }}">
+      <span class="amark" aria-hidden="true"><span class="ring"></span><span class="pip"></span></span>
+      <span class="m">{{ meta.year }}</span>
+      <span class="atitle">{{ meta.title }}</span>
+      <span class="atype">{{ meta.type }}</span>
+      <span class="aarrow" aria-hidden="true">{{ meta.arrow }}</span>
+    </a>
+    {% else %}
+    <a class="arow arow--plain" href="/projects/{{ meta.slug }}/">
+      <span class="amark" aria-hidden="true"></span>
+      <span class="m">{{ meta.yearShort or meta.year }}</span>
+      <span class="atitle">{{ meta.title }}</span>
+      <span class="atype">{{ meta.type }}</span>
+      <span class="aarrow" aria-hidden="true">{{ meta.arrow }}</span>
+    </a>
+    {% endif %}
+    {% endif %}{% endfor %}
+  </div>
+  <div class="note archive-note"><span>{{ home.archiveNote }}</span></div>
+</div>
