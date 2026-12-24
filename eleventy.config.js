@@ -99,8 +99,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("ink", (t) => (t === "light" ? "#FFFFFF" : "#0A0A0A"));
 
   return {
-    // GitHub serves this site from /aishahsa/ until aishahsa.com is connected. Set to "/" at that switch.
-    pathPrefix: process.env.GITHUB_ACTIONS ? "/aishahsa/" : "/",
+    // The site lives at the top of aishahsa.com
+    pathPrefix: "/",
     dir: { input: "src", output: "_site", includes: "_includes", data: "../content" },
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
