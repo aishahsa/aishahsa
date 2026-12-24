@@ -29,15 +29,14 @@
     el.removeAttribute("loading");
     media.appendChild(el);
     title.textContent = "";
-    // Explorations tiles carry a title, year and link; everywhere else uses the figure caption
+    // Explorations tiles carry a title and link; everywhere else uses the figure caption
     var fig = b.closest("figure"), cap = fig && fig.querySelector("figcaption");
-    var t = b.dataset.title || (cap && cap.textContent.trim()) || "", url = b.dataset.url, year = b.dataset.year;
+    var t = b.dataset.title || (cap && cap.textContent.trim()) || "", url = b.dataset.url;
     var label;
     if (url) { label = document.createElement("a"); label.href = url; label.textContent = t + " ↗"; } else { label = document.createTextNode(t); }
     title.appendChild(label);
-    if (year) { var y = document.createElement("span"); y.className = "m"; y.textContent = year; title.appendChild(y); }
     count.textContent = tiles.length > 1 ? (cur + 1) + " / " + tiles.length : "";
-    box.setAttribute("aria-label", t ? t + (year ? ", " + year : "") : box.dataset.view);
+    box.setAttribute("aria-label", t || box.dataset.view);
   }
   tiles.forEach(function (b, i) { b.addEventListener("click", function () { show(i); box.showModal(); }); });
   box.querySelector(".lb-close").addEventListener("click", function () { box.close(); });
@@ -135,3 +134,17 @@ document.querySelectorAll(".carousel").forEach(function (c) {
   window.addEventListener("load", update);
   update();
 });
+
+// Case charts on tablet and small desktop: drawings built at a fixed pixel width shrink to their column.
+// Drawings inside their own scroll region (the long journey map) are left alone.
+(() => {
+  const figs = [...document.querySelectorAll('.sec--board .bd [style^="width:"]')]
+    .filter((f) => parseFloat(f.style.width) >= 600 && f.style.width.endsWith("px") && !f.closest('[role="region"]'));
+  if (!figs.length) return;
+  const fit = () => figs.forEach((f) => {
+    const room = f.parentElement.clientWidth;
+    if (room) f.style.zoom = Math.min(1, room / parseFloat(f.style.width));
+  });
+  addEventListener("resize", fit);
+  fit();
+})();

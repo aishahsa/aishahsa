@@ -18,13 +18,12 @@ noFooter: true
   {% set it = item | image %}
   <figure class="t">
     <button type="button" class="img" data-i="{{ loop.index0 }}" aria-label="{{ explorations.labels.view }}: {{ it.caption }}"
-      data-title="{{ it.caption }}" data-year="{{ it.year or '' }}" data-url="{{ it.url or '' }}">
+      data-title="{{ it.caption }}" data-url="{{ it.url or '' }}">
       {% if it.kind == "video" %}<video src="{{ it.src }}" aria-label="{{ it.alt }}" autoplay muted loop playsinline preload="metadata"></video>
       {% else %}<img src="{{ it.src }}" alt="{{ it.alt }}" loading="lazy">{% endif %}
     </button>
     <figcaption class="xcap">
       {% if it.url %}<a class="ct" href="{{ it.url }}">{{ it.caption }} ↗</a>{% else %}<span class="ct">{{ it.caption }}</span>{% endif %}
-      <span class="m">{{ it.year or explorations.labels.yearNeeded }}</span>
     </figcaption>
   </figure>
   {% endfor %}
